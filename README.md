@@ -1,6 +1,6 @@
 # Max Czyz: sales reporting and forecasting for small businesses
 
-I'm a maths graduate (BSc Mathematics, University of York) based in Herefordshire. I help small independent businesses, especially food, drink and craft producers that sell online, make sense of the sales data they already have:
+I'm a maths graduate (BSc Mathematics, University of York) based in Herefordshire. I help small independent businesses make sense of the sales data they already have:
 
 - **clear reports:** what's selling, to whom, and when
 - **honest forecasts:** how much to make, order or budget for the busy season
