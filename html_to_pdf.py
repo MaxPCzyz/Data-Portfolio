@@ -1,8 +1,3 @@
-"""Turn an HTML report into a PDF using a headless Chromium browser (Playwright).
-
-Usage: python html_to_pdf.py path/to/report.html [more.html ...]
-Needs: pip install playwright && playwright install chromium
-"""
 import os
 import sys
 from pathlib import Path
