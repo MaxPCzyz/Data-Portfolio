@@ -1,0 +1,1547 @@
+order_id,date,channel,product,qty,unit_price,line_total,customer,notes,flag,source
+WEB-1001,2025-01-01,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!4
+WEB-1001,2025-01-01,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jan-Mar!6
+WEB-1001,2025-01-01,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jan-Mar!5
+WEB-1002,2025-01-01,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!8
+WEB-1002,2025-01-01,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!7
+WEB-1003,2025-01-01,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Jan-Mar!9
+WEB-1004,2025-01-03,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!11
+WEB-1004,2025-01-03,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!10
+WEB-1005,2025-01-04,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!12
+WEB-1006,2025-01-05,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!14
+WEB-1006,2025-01-05,Online shop,Perry 500ml,1,4.2,4.2,,,,Jan-Mar!13
+WEB-1007,2025-01-05,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!15
+WEB-1007,2025-01-05,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!16
+WEB-1007,2025-01-05,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!17
+WEB-1008,2025-01-05,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!18
+WEB-1009,2025-01-05,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!19
+WEB-1009,2025-01-05,Online shop,Perry 500ml,1,4.2,4.2,,,,Jan-Mar!20
+WEB-1010,2025-01-06,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!23
+WEB-1010,2025-01-06,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jan-Mar!21
+WEB-1011,2025-01-06,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jan-Mar!26
+WEB-1011,2025-01-06,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Jan-Mar!24
+WEB-1011,2025-01-06,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jan-Mar!25
+WEB-1012,2025-01-06,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jan-Mar!27
+WEB-1013,2025-01-07,Online shop,Perry 500ml,3,4.2,12.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jan-Mar!28
+WEB-1014,2025-01-07,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!29
+WEB-1014,2025-01-07,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!30
+WEB-1014,2025-01-07,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!31
+WS-0107-4,2025-01-07,Wholesale,Apple Juice 750ml,24,2.24,53.76,Bromyard Stores (example),,,Jan-Mar!33
+WS-0107-4,2025-01-07,Wholesale,Damson Jam 340g,24,3.15,75.6,Bromyard Stores (example),,,Jan-Mar!32
+WS-0107-4,2025-01-07,Wholesale,Dry Cider 500ml,12,2.52,30.24,Bromyard Stores (example),,,Jan-Mar!36
+WS-0107-4,2025-01-07,Wholesale,Gift Box (3 bottles),24,9.8,235.2,Bromyard Stores (example),,,Jan-Mar!34
+MKT-20250111,2025-01-11,Farmers' market,Apple Juice 750ml,11,3.2,35.2,,,,Jan-Mar!40
+MKT-20250111,2025-01-11,Farmers' market,Damson Jam 340g,9,4.5,40.5,,,,Jan-Mar!41
+MKT-20250111,2025-01-11,Farmers' market,Dry Cider 500ml,9,3.6,32.4,,,,Jan-Mar!37
+MKT-20250111,2025-01-11,Farmers' market,Gift Box (3 bottles),2,14.0,28.0,,,,Jan-Mar!43
+MKT-20250111,2025-01-11,Farmers' market,Hedgerow Chutney 300g,5,4.2,21.0,,,,Jan-Mar!42
+MKT-20250111,2025-01-11,Farmers' market,Medium Cider 500ml,9,3.8,34.2,,,,Jan-Mar!38
+MKT-20250111,2025-01-11,Farmers' market,Perry 500ml,3,4.2,12.6,,,,Jan-Mar!39
+WEB-1015,2025-01-11,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Jan-Mar!44
+WEB-1016,2025-01-12,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jan-Mar!45
+WEB-1016,2025-01-12,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jan-Mar!46
+WEB-1017,2025-01-12,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!48
+WEB-1017,2025-01-12,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!49
+WEB-1017,2025-01-12,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!47
+WEB-1018,2025-01-14,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!51
+WEB-1018,2025-01-14,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!52
+WEB-1018,2025-01-14,Online shop,Perry 500ml,2,4.2,8.4,,,,Jan-Mar!50
+WS-0114-1,2025-01-14,Wholesale,Hedgerow Chutney 300g,18,2.94,52.92,Ledbury Deli (example),,,Jan-Mar!54
+WS-0114-1,2025-01-14,Wholesale,Medium Cider 500ml,12,2.66,31.92,Ledbury Deli (example),,,Jan-Mar!53
+WS-0114-5,2025-01-14,Wholesale,Apple Juice 750ml,12,2.24,26.88,Kington Village Shop (example),,,Jan-Mar!57
+WS-0114-5,2025-01-14,Wholesale,Dry Cider 500ml,24,2.52,60.48,Kington Village Shop (example),,,Jan-Mar!56
+WS-0114-5,2025-01-14,Wholesale,Medium Cider 500ml,24,2.66,63.84,Kington Village Shop (example),,,Jan-Mar!55
+WS-0114-5,2025-01-14,Wholesale,Perry 500ml,12,2.94,35.28,Kington Village Shop (example),,,Jan-Mar!58
+WEB-1019,2025-01-16,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!60
+WEB-1019,2025-01-16,Online shop,Perry 500ml,2,4.2,8.4,,,,Jan-Mar!59
+WEB-1020,2025-01-16,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,Typed total was £420.00; qty × price = £42.00. Used qty × price.,Jan-Mar!61
+WEB-1021,2025-01-17,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!63
+WEB-1021,2025-01-17,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!62
+WEB-1022,2025-01-17,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!65
+WEB-1022,2025-01-17,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!64
+WEB-1023,2025-01-20,Online shop,Damson Jam 340g,1,4.5,4.5,,,Typed total was £45.00; qty × price = £4.50. Used qty × price.,Jan-Mar!67
+WEB-1023,2025-01-20,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!66
+WEB-1023,2025-01-20,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Jan-Mar!68
+WEB-1024,2025-01-21,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!71
+WEB-1024,2025-01-21,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!70
+WEB-1024,2025-01-21,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jan-Mar!69
+WEB-1025,2025-01-21,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!74
+WEB-1025,2025-01-21,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!72
+WEB-1025,2025-01-21,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Jan-Mar!73
+WS-0121-4,2025-01-21,Wholesale,Apple Juice 750ml,6,2.24,13.44,Bromyard Stores (example),,,Jan-Mar!75
+WS-0121-4,2025-01-21,Wholesale,Dry Cider 500ml,24,2.52,60.48,Bromyard Stores (example),,,Jan-Mar!78
+WS-0121-4,2025-01-21,Wholesale,Hedgerow Chutney 300g,18,2.94,52.92,Bromyard Stores (example),,,Jan-Mar!77
+WS-0121-4,2025-01-21,Wholesale,Perry 500ml,18,2.94,52.92,Bromyard Stores (example),,,Jan-Mar!76
+WEB-1026,2025-01-22,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!80
+WEB-1026,2025-01-22,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!81
+WEB-1026,2025-01-22,Online shop,Medium Cider 500ml,3,3.8,11.4,,,Typed total was £114.00; qty × price = £11.40. Used qty × price.,Jan-Mar!79
+WEB-1027,2025-01-22,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!82
+WEB-1027,2025-01-22,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jan-Mar!83
+MKT-20250125,2025-01-25,Farmers' market,Apple Juice 750ml,6,3.2,19.2,,,,Jan-Mar!87
+MKT-20250125,2025-01-25,Farmers' market,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!88
+MKT-20250125,2025-01-25,Farmers' market,Dry Cider 500ml,13,3.6,46.8,,,,Jan-Mar!84
+MKT-20250125,2025-01-25,Farmers' market,Gift Box (3 bottles),2,14.0,28.0,,,,Jan-Mar!90
+MKT-20250125,2025-01-25,Farmers' market,Hedgerow Chutney 300g,7,4.2,29.4,,,,Jan-Mar!89
+MKT-20250125,2025-01-25,Farmers' market,Medium Cider 500ml,13,3.8,49.4,,,,Jan-Mar!85
+MKT-20250125,2025-01-25,Farmers' market,Perry 500ml,6,4.2,25.2,,,,Jan-Mar!86
+WEB-1028,2025-01-25,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jan-Mar!91
+WEB-1028,2025-01-25,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!93
+WEB-1028,2025-01-25,Online shop,Perry 500ml,3,4.2,12.6,,,,Jan-Mar!92
+WEB-1025,2025-01-26,Online shop,Dry Cider 500ml,-1,3.6,-3.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jan-Mar!94
+WEB-1029,2025-01-26,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!97
+WEB-1029,2025-01-26,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jan-Mar!95
+WEB-1029,2025-01-26,Online shop,Perry 500ml,3,4.2,12.6,,,,Jan-Mar!96
+WEB-1030,2025-01-27,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!98
+WEB-1030,2025-01-27,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!99
+WEB-1030,2025-01-27,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jan-Mar!100
+WEB-1031,2025-01-27,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jan-Mar!103
+WEB-1031,2025-01-27,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!102
+WEB-1031,2025-01-27,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!101
+WEB-1032,2025-01-28,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!105
+WEB-1033,2025-01-28,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!106
+WEB-1033,2025-01-28,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jan-Mar!107
+WS-0128-3,2025-01-28,Wholesale,Gift Box (3 bottles),12,9.8,117.6,Malvern Larder (example),,,Jan-Mar!108
+WS-0128-3,2025-01-28,Wholesale,Medium Cider 500ml,6,2.66,15.96,Malvern Larder (example),,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jan-Mar!109
+WEB-1034,2025-01-31,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jan-Mar!110
+WEB-1035,2025-02-01,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,Typed total was £84.00; qty × price = £8.40. Used qty × price.,Jan-Mar!112
+WEB-1036,2025-02-02,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!113
+WEB-1036,2025-02-02,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jan-Mar!114
+WEB-1037,2025-02-02,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!115
+WEB-1037,2025-02-02,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!116
+WEB-1038,2025-02-03,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!117
+WEB-1038,2025-02-03,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Jan-Mar!119
+WEB-1038,2025-02-03,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!118
+WEB-1039,2025-02-04,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!120
+WS-0204-1,2025-02-04,Wholesale,Apple Juice 750ml,24,2.24,53.76,Ledbury Deli (example),,,Jan-Mar!121
+WS-0204-1,2025-02-04,Wholesale,Perry 500ml,18,2.94,52.92,Ledbury Deli (example),,,Jan-Mar!122
+WS-0204-5,2025-02-04,Wholesale,Hedgerow Chutney 300g,24,2.94,70.56,Kington Village Shop (example),,,Jan-Mar!124
+WS-0204-5,2025-02-04,Wholesale,Medium Cider 500ml,6,2.66,15.96,Kington Village Shop (example),,,Jan-Mar!123
+WEB-1040,2025-02-05,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jan-Mar!125
+WEB-1041,2025-02-05,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!127
+WEB-1041,2025-02-05,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!126
+WEB-1042,2025-02-06,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!128
+WEB-1043,2025-02-06,Online shop,Perry 500ml,3,4.2,12.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jan-Mar!129
+WEB-1044,2025-02-07,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!130
+WEB-1045,2025-02-07,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!133
+WEB-1045,2025-02-07,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!134
+WEB-1045,2025-02-07,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jan-Mar!132
+MKT-20250208,2025-02-08,Farmers' market,Apple Juice 750ml,13,3.2,41.6,,,,Jan-Mar!138
+MKT-20250208,2025-02-08,Farmers' market,Damson Jam 340g,9,4.5,40.5,,,,Jan-Mar!139
+MKT-20250208,2025-02-08,Farmers' market,Dry Cider 500ml,11,3.6,39.6,,,,Jan-Mar!135
+MKT-20250208,2025-02-08,Farmers' market,Hedgerow Chutney 300g,7,4.2,29.4,,,,Jan-Mar!140
+MKT-20250208,2025-02-08,Farmers' market,Medium Cider 500ml,13,3.8,49.4,,,,Jan-Mar!136
+MKT-20250208,2025-02-08,Farmers' market,Perry 500ml,4,4.2,16.8,,,,Jan-Mar!137
+WEB-1046,2025-02-09,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!142
+WEB-1046,2025-02-09,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!141
+WEB-1047,2025-02-09,Online shop,Apple Juice 750ml,3,3.2,9.6,,,Typed total was £96.00; qty × price = £9.60. Used qty × price.,Jan-Mar!143
+WEB-1048,2025-02-10,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jan-Mar!144
+WEB-1048,2025-02-10,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!145
+WEB-1049,2025-02-11,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!148
+WEB-1049,2025-02-11,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!147
+WEB-1049,2025-02-11,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jan-Mar!146
+WEB-1050,2025-02-11,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jan-Mar!149
+WEB-1050,2025-02-11,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!151
+WEB-1050,2025-02-11,Online shop,Perry 500ml,3,4.2,12.6,,,,Jan-Mar!150
+WS-0211-2,2025-02-11,Wholesale,Apple Juice 750ml,6,2.24,13.44,Ross Farm Shop (example),,,Jan-Mar!155
+WS-0211-2,2025-02-11,Wholesale,Damson Jam 340g,12,3.15,37.8,Ross Farm Shop (example),,,Jan-Mar!152
+WS-0211-2,2025-02-11,Wholesale,Hedgerow Chutney 300g,12,2.94,35.28,Ross Farm Shop (example),,,Jan-Mar!153
+WS-0211-2,2025-02-11,Wholesale,Medium Cider 500ml,6,2.66,15.96,Ross Farm Shop (example),,,Jan-Mar!154
+WEB-1051,2025-02-12,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jan-Mar!157
+WEB-1051,2025-02-12,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!158
+WEB-1051,2025-02-12,Online shop,Dry Cider 500ml,1,3.6,3.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jan-Mar!159
+WEB-1052,2025-02-12,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!160
+WEB-1053,2025-02-13,Online shop,Perry 500ml,1,4.2,4.2,,,,Jan-Mar!161
+WEB-1054,2025-02-15,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!163
+WEB-1054,2025-02-15,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!162
+WEB-1055,2025-02-15,Online shop,Damson Jam 340g,3,4.5,13.5,,,Typed total was £135.00; qty × price = £13.50. Used qty × price.,Jan-Mar!164
+WEB-1056,2025-02-16,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!167
+WEB-1056,2025-02-16,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!165
+WEB-1056,2025-02-16,Online shop,Perry 500ml,1,4.2,4.2,,,,Jan-Mar!166
+WEB-1057,2025-02-17,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!168
+WEB-1057,2025-02-17,Online shop,Damson Jam 340g,1,4.5,4.5,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jan-Mar!170
+WEB-1057,2025-02-17,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!169
+WEB-1058,2025-02-17,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jan-Mar!171
+WEB-1058,2025-02-17,Online shop,Perry 500ml,3,4.2,12.6,,,,Jan-Mar!172
+WEB-1059,2025-02-18,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!173
+WEB-1059,2025-02-18,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!174
+WEB-1059,2025-02-18,Online shop,Perry 500ml,1,4.2,4.2,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jan-Mar!175
+WS-0218-2,2025-02-18,Wholesale,Apple Juice 750ml,12,2.24,26.88,Ross Farm Shop (example),,,Jan-Mar!176
+WS-0218-2,2025-02-18,Wholesale,Perry 500ml,6,2.94,17.64,Ross Farm Shop (example),,,Jan-Mar!177
+WS-0218-3,2025-02-18,Wholesale,Dry Cider 500ml,12,2.52,30.24,Malvern Larder (example),,,Jan-Mar!180
+WS-0218-3,2025-02-18,Wholesale,Gift Box (3 bottles),24,9.8,235.2,Malvern Larder (example),,,Jan-Mar!178
+WS-0218-3,2025-02-18,Wholesale,Medium Cider 500ml,24,2.66,63.84,Malvern Larder (example),,,Jan-Mar!179
+WEB-1060,2025-02-20,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!183
+WEB-1060,2025-02-20,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Jan-Mar!181
+WEB-1060,2025-02-20,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jan-Mar!182
+MKT-20250222,2025-02-22,Farmers' market,Apple Juice 750ml,11,3.2,35.2,,,,Jan-Mar!187
+MKT-20250222,2025-02-22,Farmers' market,Damson Jam 340g,9,4.5,40.5,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jan-Mar!188
+MKT-20250222,2025-02-22,Farmers' market,Dry Cider 500ml,6,3.6,21.6,,,Typed total was £216.00; qty × price = £21.60. Used qty × price.,Jan-Mar!184
+MKT-20250222,2025-02-22,Farmers' market,Hedgerow Chutney 300g,4,4.2,16.8,,,,Jan-Mar!190
+MKT-20250222,2025-02-22,Farmers' market,Medium Cider 500ml,9,3.8,34.2,,,,Jan-Mar!185
+MKT-20250222,2025-02-22,Farmers' market,Perry 500ml,4,4.2,16.8,,,,Jan-Mar!186
+WEB-1061,2025-02-22,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!191
+WEB-1062,2025-02-23,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!192
+WEB-1063,2025-02-23,Online shop,Perry 500ml,1,4.2,4.2,,,,Jan-Mar!193
+WEB-1064,2025-02-24,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!194
+WEB-1064,2025-02-24,Online shop,Perry 500ml,3,4.2,12.6,,,,Jan-Mar!195
+WEB-1065,2025-02-24,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!196
+WEB-1066,2025-02-25,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jan-Mar!197
+WEB-1067,2025-02-25,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!198
+WS-0225-1,2025-02-25,Wholesale,Dry Cider 500ml,24,2.52,60.48,Ledbury Deli (example),,,Jan-Mar!199
+WS-0225-1,2025-02-25,Wholesale,Medium Cider 500ml,12,2.66,31.92,Ledbury Deli (example),,,Jan-Mar!200
+WS-0225-3,2025-02-25,Wholesale,Apple Juice 750ml,18,2.24,40.32,Malvern Larder (example),,,Jan-Mar!202
+WS-0225-3,2025-02-25,Wholesale,Gift Box (3 bottles),12,9.8,117.6,Malvern Larder (example),,Typed total was £118.60; qty × price = £117.60. Used qty × price.,Jan-Mar!204
+WS-0225-3,2025-02-25,Wholesale,Medium Cider 500ml,24,2.66,63.84,Malvern Larder (example),,,Jan-Mar!201
+WS-0225-3,2025-02-25,Wholesale,Perry 500ml,12,2.94,35.28,Malvern Larder (example),,,Jan-Mar!203
+WEB-1068,2025-02-27,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jan-Mar!206
+WEB-1068,2025-02-27,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!205
+WEB-1069,2025-02-27,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jan-Mar!208
+WEB-1069,2025-02-27,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!207
+WEB-1069,2025-02-27,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!209
+WEB-1070,2025-02-28,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jan-Mar!211
+WEB-1070,2025-02-28,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!210
+WEB-1071,2025-03-01,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jan-Mar!214
+WEB-1071,2025-03-01,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!215
+WEB-1071,2025-03-01,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jan-Mar!213
+WEB-1072,2025-03-01,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!216
+WEB-1072,2025-03-01,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!217
+WEB-1072,2025-03-01,Online shop,Perry 500ml,2,4.2,8.4,,,,Jan-Mar!218
+WEB-1073,2025-03-01,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jan-Mar!220
+WEB-1073,2025-03-01,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!219
+WEB-1073,2025-03-01,Online shop,Medium Cider 500ml,1,3.8,3.8,,,Typed total was £38.00; qty × price = £3.80. Used qty × price.,Jan-Mar!221
+WEB-1074,2025-03-02,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!223
+WEB-1074,2025-03-02,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!224
+WEB-1074,2025-03-02,Online shop,Perry 500ml,3,4.2,12.6,,,,Jan-Mar!222
+WEB-1075,2025-03-03,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!226
+WEB-1075,2025-03-03,Online shop,Perry 500ml,1,4.2,4.2,,,,Jan-Mar!225
+WEB-1076,2025-03-04,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!228
+WEB-1076,2025-03-04,Online shop,Perry 500ml,3,4.2,12.6,,,,Jan-Mar!227
+WS-0304-2,2025-03-04,Wholesale,Damson Jam 340g,24,3.15,75.6,Ross Farm Shop (example),,,Jan-Mar!230
+WS-0304-2,2025-03-04,Wholesale,Medium Cider 500ml,6,2.66,15.96,Ross Farm Shop (example),,,Jan-Mar!231
+WS-0304-2,2025-03-04,Wholesale,Perry 500ml,6,2.94,17.64,Ross Farm Shop (example),,,Jan-Mar!229
+WS-0304-4,2025-03-04,Wholesale,Apple Juice 750ml,6,2.24,13.44,Bromyard Stores (example),,,Jan-Mar!233
+WS-0304-4,2025-03-04,Wholesale,Damson Jam 340g,12,3.15,37.8,Bromyard Stores (example),,,Jan-Mar!235
+WS-0304-4,2025-03-04,Wholesale,Dry Cider 500ml,6,2.52,15.12,Bromyard Stores (example),,Typed total was £151.20; qty × price = £15.12. Used qty × price.,Jan-Mar!232
+WS-0304-4,2025-03-04,Wholesale,Medium Cider 500ml,6,2.66,15.96,Bromyard Stores (example),,,Jan-Mar!234
+WEB-1077,2025-03-06,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jan-Mar!237
+WEB-1077,2025-03-06,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!236
+WEB-1078,2025-03-06,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!238
+WEB-1079,2025-03-06,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!239
+WEB-1080,2025-03-06,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!241
+WEB-1080,2025-03-06,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jan-Mar!240
+MKT-20250308,2025-03-08,Farmers' market,Apple Juice 750ml,4,3.2,12.8,,,,Jan-Mar!245
+MKT-20250308,2025-03-08,Farmers' market,Damson Jam 340g,6,4.5,27.0,,,,Jan-Mar!246
+MKT-20250308,2025-03-08,Farmers' market,Dry Cider 500ml,13,3.6,46.8,,,,Jan-Mar!242
+MKT-20250308,2025-03-08,Farmers' market,Gift Box (3 bottles),1,14.0,14.0,,,,Jan-Mar!248
+MKT-20250308,2025-03-08,Farmers' market,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jan-Mar!247
+MKT-20250308,2025-03-08,Farmers' market,Medium Cider 500ml,12,3.8,45.6,,,,Jan-Mar!243
+MKT-20250308,2025-03-08,Farmers' market,Perry 500ml,11,4.2,46.2,,,,Jan-Mar!244
+WEB-1081,2025-03-08,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jan-Mar!249
+WEB-1082,2025-03-08,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!250
+WEB-1082,2025-03-08,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!251
+WEB-1082,2025-03-08,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!252
+WS-0311-3,2025-03-11,Wholesale,Apple Juice 750ml,12,2.24,26.88,Malvern Larder (example),,,Jan-Mar!255
+WS-0311-3,2025-03-11,Wholesale,Dry Cider 500ml,6,2.52,15.12,Malvern Larder (example),,,Jan-Mar!254
+WS-0311-3,2025-03-11,Wholesale,Hedgerow Chutney 300g,18,2.94,52.92,Malvern Larder (example),,,Jan-Mar!256
+WS-0311-3,2025-03-11,Wholesale,Perry 500ml,24,2.94,70.56,Malvern Larder (example),,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jan-Mar!253
+WEB-1083,2025-03-12,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jan-Mar!257
+WEB-1083,2025-03-12,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!258
+WEB-1084,2025-03-13,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!261
+WEB-1084,2025-03-13,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!259
+WEB-1084,2025-03-13,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jan-Mar!260
+WEB-1085,2025-03-13,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!262
+WEB-1086,2025-03-13,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!263
+WEB-1086,2025-03-13,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jan-Mar!264
+WEB-1086,2025-03-13,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!265
+WEB-1087,2025-03-17,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jan-Mar!266
+WEB-1087,2025-03-17,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jan-Mar!267
+WEB-1088,2025-03-18,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!268
+WEB-1088,2025-03-18,Online shop,Perry 500ml,1,4.2,4.2,,,,Jan-Mar!269
+WS-0318-1,2025-03-18,Wholesale,Apple Juice 750ml,24,2.24,53.76,Ledbury Deli (example),,,Jan-Mar!271
+WS-0318-1,2025-03-18,Wholesale,Dry Cider 500ml,6,2.52,15.12,Ledbury Deli (example),,,Jan-Mar!270
+WS-0318-2,2025-03-18,Wholesale,Apple Juice 750ml,6,2.24,13.44,Ross Farm Shop (example),,,Jan-Mar!272
+WS-0318-2,2025-03-18,Wholesale,Dry Cider 500ml,12,2.52,30.24,Ross Farm Shop (example),,,Jan-Mar!274
+WS-0318-2,2025-03-18,Wholesale,Medium Cider 500ml,12,2.66,31.92,Ross Farm Shop (example),,,Jan-Mar!275
+WS-0318-2,2025-03-18,Wholesale,Perry 500ml,18,2.94,52.92,Ross Farm Shop (example),,,Jan-Mar!273
+WS-0318-5,2025-03-18,Wholesale,Apple Juice 750ml,18,2.24,40.32,Kington Village Shop (example),,,Jan-Mar!277
+WS-0318-5,2025-03-18,Wholesale,Dry Cider 500ml,18,2.52,45.36,Kington Village Shop (example),,,Jan-Mar!278
+WS-0318-5,2025-03-18,Wholesale,Perry 500ml,24,2.94,70.56,Kington Village Shop (example),,,Jan-Mar!276
+WEB-1089,2025-03-20,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jan-Mar!279
+WEB-1089,2025-03-20,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!280
+MKT-20250322,2025-03-22,Farmers' market,Apple Juice 750ml,12,3.2,38.4,,,,Jan-Mar!284
+MKT-20250322,2025-03-22,Farmers' market,Damson Jam 340g,7,4.5,31.5,,,,Jan-Mar!285
+MKT-20250322,2025-03-22,Farmers' market,Dry Cider 500ml,10,3.6,36.0,,,,Jan-Mar!281
+MKT-20250322,2025-03-22,Farmers' market,Gift Box (3 bottles),3,14.0,42.0,,,,Jan-Mar!287
+MKT-20250322,2025-03-22,Farmers' market,Hedgerow Chutney 300g,7,4.2,29.4,,,,Jan-Mar!286
+MKT-20250322,2025-03-22,Farmers' market,Medium Cider 500ml,6,3.8,22.8,,,,Jan-Mar!282
+MKT-20250322,2025-03-22,Farmers' market,Perry 500ml,7,4.2,29.4,,,,Jan-Mar!283
+WEB-1090,2025-03-22,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jan-Mar!288
+WEB-1091,2025-03-22,Online shop,Perry 500ml,1,4.2,4.2,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jan-Mar!289
+WEB-1092,2025-03-23,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jan-Mar!290
+WEB-1093,2025-03-23,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jan-Mar!293
+WEB-1093,2025-03-23,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!291
+WEB-1093,2025-03-23,Online shop,Perry 500ml,2,4.2,8.4,,,,Jan-Mar!292
+WEB-1094,2025-03-24,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jan-Mar!294
+WEB-1094,2025-03-24,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!295
+WEB-1095,2025-03-24,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jan-Mar!296
+WEB-1095,2025-03-24,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!297
+WEB-1095,2025-03-24,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jan-Mar!298
+WEB-1096,2025-03-26,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!300
+WEB-1096,2025-03-26,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!301
+WEB-1096,2025-03-26,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!299
+WEB-1097,2025-03-26,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!304
+WEB-1097,2025-03-26,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Jan-Mar!302
+WEB-1097,2025-03-26,Online shop,Perry 500ml,1,4.2,4.2,,,,Jan-Mar!303
+WEB-1098,2025-03-26,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jan-Mar!305
+WEB-1099,2025-03-26,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!306
+WEB-1100,2025-03-27,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jan-Mar!307
+WEB-1101,2025-03-30,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!308
+WEB-1101,2025-03-30,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jan-Mar!309
+WEB-1102,2025-03-30,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jan-Mar!312
+WEB-1102,2025-03-30,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Jan-Mar!310
+WEB-1102,2025-03-30,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!311
+WEB-1103,2025-03-30,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jan-Mar!313
+WEB-1103,2025-03-30,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jan-Mar!314
+WEB-1096,2025-03-31,Online shop,Dry Cider 500ml,-1,3.6,-3.6,,,,Jan-Mar!315
+WEB-1104,2025-03-31,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jan-Mar!318
+WEB-1104,2025-03-31,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jan-Mar!316
+WEB-1104,2025-03-31,Online shop,Perry 500ml,1,4.2,4.2,,,,Jan-Mar!317
+WEB-1105,2025-03-31,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jan-Mar!319
+WEB-1105,2025-03-31,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jan-Mar!321
+WEB-1105,2025-03-31,Online shop,Perry 500ml,2,4.2,8.4,,,,Jan-Mar!320
+WEB-1106,2025-04-01,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!4
+WEB-1107,2025-04-02,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Apr-Jun!7
+WEB-1107,2025-04-02,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!5
+WEB-1107,2025-04-02,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!6
+WEB-1108,2025-04-04,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,Typed total was £126.00; qty × price = £12.60. Used qty × price.,Apr-Jun!8
+WEB-1109,2025-04-04,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!9
+MKT-20250405,2025-04-05,Farmers' market,Apple Juice 750ml,10,3.2,32.0,,,,Apr-Jun!13
+MKT-20250405,2025-04-05,Farmers' market,Damson Jam 340g,4,4.5,18.0,,,,Apr-Jun!14
+MKT-20250405,2025-04-05,Farmers' market,Dry Cider 500ml,9,3.6,32.4,,,,Apr-Jun!10
+MKT-20250405,2025-04-05,Farmers' market,Hedgerow Chutney 300g,4,4.2,16.8,,,,Apr-Jun!15
+MKT-20250405,2025-04-05,Farmers' market,Medium Cider 500ml,13,3.8,49.4,,,,Apr-Jun!11
+MKT-20250405,2025-04-05,Farmers' market,Perry 500ml,9,4.2,37.8,,,,Apr-Jun!12
+WEB-1110,2025-04-07,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!16
+WEB-1111,2025-04-08,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!18
+WS-0408-1,2025-04-08,Wholesale,Apple Juice 750ml,18,2.24,40.32,Ledbury Deli (example),,,Apr-Jun!19
+WS-0408-1,2025-04-08,Wholesale,Damson Jam 340g,18,3.15,56.7,Ledbury Deli (example),,,Apr-Jun!20
+WS-0408-1,2025-04-08,Wholesale,Dry Cider 500ml,6,2.52,15.12,Ledbury Deli (example),,,Apr-Jun!22
+WS-0408-1,2025-04-08,Wholesale,Medium Cider 500ml,12,2.66,31.92,Ledbury Deli (example),,,Apr-Jun!21
+WS-0408-3,2025-04-08,Wholesale,Apple Juice 750ml,12,2.24,26.88,Malvern Larder (example),,,Apr-Jun!24
+WS-0408-3,2025-04-08,Wholesale,Damson Jam 340g,12,3.15,37.8,Malvern Larder (example),,,Apr-Jun!25
+WS-0408-3,2025-04-08,Wholesale,Dry Cider 500ml,24,2.52,60.48,Malvern Larder (example),,Typed total was £604.80; qty × price = £60.48. Used qty × price.,Apr-Jun!23
+WS-0408-3,2025-04-08,Wholesale,Medium Cider 500ml,12,2.66,31.92,Malvern Larder (example),,,Apr-Jun!26
+WEB-1112,2025-04-09,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!28
+WEB-1112,2025-04-09,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!27
+WEB-1113,2025-04-09,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!31
+WEB-1113,2025-04-09,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Apr-Jun!32
+WEB-1113,2025-04-09,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!29
+WEB-1114,2025-04-09,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Apr-Jun!34
+WEB-1114,2025-04-09,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!33
+WEB-1115,2025-04-10,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!36
+WEB-1115,2025-04-10,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!37
+WEB-1115,2025-04-10,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Apr-Jun!35
+WEB-1116,2025-04-11,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!39
+WEB-1116,2025-04-11,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!40
+WEB-1116,2025-04-11,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!38
+WEB-1117,2025-04-12,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!41
+WEB-1118,2025-04-13,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!42
+WEB-1119,2025-04-13,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!43
+WEB-1119,2025-04-13,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!44
+WEB-1120,2025-04-15,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!45
+WEB-1120,2025-04-15,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!46
+WEB-1121,2025-04-15,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Apr-Jun!48
+WEB-1121,2025-04-15,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!47
+WEB-1121,2025-04-15,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Apr-Jun!49
+WS-0415-2,2025-04-15,Wholesale,Apple Juice 750ml,6,2.24,13.44,Ross Farm Shop (example),,,Apr-Jun!51
+WS-0415-2,2025-04-15,Wholesale,Dry Cider 500ml,24,2.52,60.48,Ross Farm Shop (example),,,Apr-Jun!50
+WS-0415-2,2025-04-15,Wholesale,Perry 500ml,18,2.94,52.92,Ross Farm Shop (example),,,Apr-Jun!52
+WEB-1122,2025-04-18,Online shop,Damson Jam 340g,1,4.5,4.5,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!54
+WEB-1122,2025-04-18,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!53
+WEB-1123,2025-04-18,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!56
+WEB-1123,2025-04-18,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!55
+MKT-20250419,2025-04-19,Farmers' market,Apple Juice 750ml,10,3.2,32.0,,,,Apr-Jun!60
+MKT-20250419,2025-04-19,Farmers' market,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!61
+MKT-20250419,2025-04-19,Farmers' market,Dry Cider 500ml,11,3.6,39.6,,,,Apr-Jun!57
+MKT-20250419,2025-04-19,Farmers' market,Gift Box (3 bottles),2,14.0,28.0,,,,Apr-Jun!63
+MKT-20250419,2025-04-19,Farmers' market,Hedgerow Chutney 300g,8,4.2,33.6,,,,Apr-Jun!62
+MKT-20250419,2025-04-19,Farmers' market,Medium Cider 500ml,19,3.8,72.2,,,,Apr-Jun!58
+MKT-20250419,2025-04-19,Farmers' market,Perry 500ml,8,4.2,33.6,,,,Apr-Jun!59
+WEB-1124,2025-04-19,Online shop,Dry Cider 500ml,2,3.6,7.2,,,Typed total was £8.20; qty × price = £7.20. Used qty × price.,Apr-Jun!64
+WEB-1124,2025-04-19,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!65
+WEB-1125,2025-04-20,Online shop,Apple Juice 750ml,2,3.2,6.4,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!66
+WEB-1126,2025-04-20,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!68
+WEB-1126,2025-04-20,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Apr-Jun!67
+WEB-1127,2025-04-21,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!71
+WEB-1127,2025-04-21,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!70
+WEB-1127,2025-04-21,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!69
+WEB-1128,2025-04-21,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Apr-Jun!73
+WEB-1128,2025-04-21,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!72
+WEB-1129,2025-04-21,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Apr-Jun!75
+WEB-1129,2025-04-21,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!74
+WEB-1130,2025-04-22,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!77
+WEB-1130,2025-04-22,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!78
+WEB-1130,2025-04-22,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!76
+WEB-1131,2025-04-22,Online shop,Damson Jam 340g,3,4.5,13.5,,,Typed total was £135.00; qty × price = £13.50. Used qty × price.,Apr-Jun!79
+WS-0422-4,2025-04-22,Wholesale,Dry Cider 500ml,12,2.52,30.24,Bromyard Stores (example),,,Apr-Jun!83
+WS-0422-4,2025-04-22,Wholesale,Gift Box (3 bottles),18,9.8,176.4,Bromyard Stores (example),,,Apr-Jun!82
+WS-0422-4,2025-04-22,Wholesale,Medium Cider 500ml,12,2.66,31.92,Bromyard Stores (example),,,Apr-Jun!80
+WS-0422-4,2025-04-22,Wholesale,Perry 500ml,6,2.94,17.64,Bromyard Stores (example),,,Apr-Jun!81
+WS-0422-5,2025-04-22,Wholesale,Apple Juice 750ml,24,2.24,53.76,Kington Village Shop (example),,,Apr-Jun!86
+WS-0422-5,2025-04-22,Wholesale,Damson Jam 340g,12,3.15,37.8,Kington Village Shop (example),,,Apr-Jun!85
+WS-0422-5,2025-04-22,Wholesale,Hedgerow Chutney 300g,18,2.94,52.92,Kington Village Shop (example),,,Apr-Jun!84
+WEB-1132,2025-04-24,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Apr-Jun!87
+WEB-1132,2025-04-24,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!88
+WEB-1133,2025-04-25,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!89
+WEB-1133,2025-04-25,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!90
+WEB-1134,2025-04-25,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!91
+WEB-1134,2025-04-25,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!92
+WEB-1135,2025-04-26,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!94
+WEB-1135,2025-04-26,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Apr-Jun!93
+WEB-1136,2025-04-26,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!95
+WEB-1137,2025-04-26,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!96
+WEB-1138,2025-04-27,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!100
+WEB-1138,2025-04-27,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!98
+WEB-1138,2025-04-27,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!99
+WEB-1132,2025-04-29,Online shop,Medium Cider 500ml,-1,3.8,-3.8,,,,Apr-Jun!101
+WEB-1139,2025-04-29,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!103
+WS-0429-1,2025-04-29,Wholesale,Apple Juice 750ml,24,2.24,53.76,Ledbury Deli (example),,,Apr-Jun!104
+WS-0429-1,2025-04-29,Wholesale,Damson Jam 340g,12,3.15,37.8,Ledbury Deli (example),,,Apr-Jun!107
+WS-0429-1,2025-04-29,Wholesale,Dry Cider 500ml,24,2.52,60.48,Ledbury Deli (example),,,Apr-Jun!106
+WS-0429-1,2025-04-29,Wholesale,Medium Cider 500ml,24,2.66,63.84,Ledbury Deli (example),,,Apr-Jun!105
+WEB-1135,2025-05-01,Online shop,Dry Cider 500ml,-1,3.6,-3.6,,,,Apr-Jun!109
+WEB-1140,2025-05-01,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Apr-Jun!111
+WEB-1140,2025-05-01,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!110
+WEB-1140,2025-05-01,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!112
+WEB-1141,2025-05-01,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Apr-Jun!114
+WEB-1141,2025-05-01,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Apr-Jun!113
+WEB-1142,2025-05-01,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Apr-Jun!119
+WEB-1142,2025-05-01,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!115
+WEB-1142,2025-05-01,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!117
+WEB-1143,2025-05-02,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Apr-Jun!120
+WEB-1143,2025-05-02,Online shop,Dry Cider 500ml,2,3.6,7.2,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!122
+WEB-1143,2025-05-02,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!121
+MKT-20250503,2025-05-03,Farmers' market,Apple Juice 750ml,16,3.2,51.2,,,,Apr-Jun!126
+MKT-20250503,2025-05-03,Farmers' market,Damson Jam 340g,11,4.5,49.5,,,,Apr-Jun!128
+MKT-20250503,2025-05-03,Farmers' market,Dry Cider 500ml,15,3.6,54.0,,,,Apr-Jun!123
+MKT-20250503,2025-05-03,Farmers' market,Gift Box (3 bottles),3,14.0,42.0,,,Typed total was £43.00; qty × price = £42.00. Used qty × price.,Apr-Jun!130
+MKT-20250503,2025-05-03,Farmers' market,Hedgerow Chutney 300g,4,4.2,16.8,,,,Apr-Jun!129
+MKT-20250503,2025-05-03,Farmers' market,Medium Cider 500ml,22,3.8,83.6,,,,Apr-Jun!124
+MKT-20250503,2025-05-03,Farmers' market,Perry 500ml,9,4.2,37.8,,,,Apr-Jun!125
+WEB-1144,2025-05-04,Online shop,Dry Cider 500ml,2,3.6,7.2,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!132
+WEB-1144,2025-05-04,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!131
+WEB-1145,2025-05-05,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!135
+WEB-1145,2025-05-05,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!133
+WEB-1145,2025-05-05,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!134
+WEB-1146,2025-05-05,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!137
+WEB-1146,2025-05-05,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!138
+WEB-1146,2025-05-05,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!136
+WEB-1147,2025-05-06,Online shop,Damson Jam 340g,1,4.5,4.5,,,Typed total was £45.00; qty × price = £4.50. Used qty × price.,Apr-Jun!141
+WEB-1147,2025-05-06,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!140
+WEB-1147,2025-05-06,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Apr-Jun!139
+WEB-1148,2025-05-06,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!142
+WEB-1148,2025-05-06,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Apr-Jun!144
+WEB-1148,2025-05-06,Online shop,Medium Cider 500ml,2,3.8,7.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!143
+WEB-1149,2025-05-07,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!145
+WEB-1150,2025-05-09,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!146
+WEB-1151,2025-05-10,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!147
+WEB-1152,2025-05-10,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!149
+WEB-1152,2025-05-10,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!148
+WEB-1153,2025-05-11,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!150
+WEB-1154,2025-05-12,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!152
+WEB-1154,2025-05-12,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!151
+WS-0513-1,2025-05-13,Wholesale,Dry Cider 500ml,12,2.52,30.24,Ledbury Deli (example),,,Apr-Jun!153
+WS-0513-1,2025-05-13,Wholesale,Hedgerow Chutney 300g,18,2.94,52.92,Ledbury Deli (example),,,Apr-Jun!154
+WS-0513-1,2025-05-13,Wholesale,Medium Cider 500ml,24,2.66,63.84,Ledbury Deli (example),,,Apr-Jun!155
+WS-0513-2,2025-05-13,Wholesale,Dry Cider 500ml,12,2.52,30.24,Ross Farm Shop (example),,,Apr-Jun!156
+WS-0513-2,2025-05-13,Wholesale,Medium Cider 500ml,12,2.66,31.92,Ross Farm Shop (example),,,Apr-Jun!157
+WEB-1155,2025-05-14,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Apr-Jun!158
+WEB-1156,2025-05-15,Online shop,Perry 500ml,1,4.2,4.2,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!159
+MKT-20250517,2025-05-17,Farmers' market,Apple Juice 750ml,11,3.2,35.2,,,,Apr-Jun!163
+MKT-20250517,2025-05-17,Farmers' market,Damson Jam 340g,5,4.5,22.5,,,,Apr-Jun!164
+MKT-20250517,2025-05-17,Farmers' market,Dry Cider 500ml,18,3.6,64.8,,,,Apr-Jun!160
+MKT-20250517,2025-05-17,Farmers' market,Hedgerow Chutney 300g,3,4.2,12.6,,,,Apr-Jun!165
+MKT-20250517,2025-05-17,Farmers' market,Medium Cider 500ml,23,3.8,87.4,,,,Apr-Jun!161
+MKT-20250517,2025-05-17,Farmers' market,Perry 500ml,12,4.2,50.4,,,,Apr-Jun!162
+WEB-1157,2025-05-17,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Apr-Jun!168
+WEB-1157,2025-05-17,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!166
+WEB-1157,2025-05-17,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Apr-Jun!167
+WEB-1158,2025-05-17,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!170
+WEB-1158,2025-05-17,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Apr-Jun!169
+WEB-1158,2025-05-17,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!171
+WEB-1159,2025-05-17,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Apr-Jun!172
+WEB-1159,2025-05-17,Online shop,Medium Cider 500ml,3,3.8,11.4,,,Typed total was £114.00; qty × price = £11.40. Used qty × price.,Apr-Jun!173
+WEB-1159,2025-05-17,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!174
+WEB-1160,2025-05-18,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!177
+WEB-1160,2025-05-18,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Apr-Jun!176
+WEB-1160,2025-05-18,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!175
+WEB-1161,2025-05-19,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Apr-Jun!180
+WEB-1161,2025-05-19,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!178
+WEB-1161,2025-05-19,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!179
+WEB-1156,2025-05-20,Online shop,Perry 500ml,-1,4.2,-4.2,,,,Apr-Jun!181
+WEB-1162,2025-05-20,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!183
+WEB-1162,2025-05-20,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Apr-Jun!184
+WEB-1162,2025-05-20,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!182
+WS-0520-1,2025-05-20,Wholesale,Apple Juice 750ml,18,2.24,40.32,Ledbury Deli (example),,,Apr-Jun!187
+WS-0520-1,2025-05-20,Wholesale,Damson Jam 340g,6,3.15,18.9,Ledbury Deli (example),,,Apr-Jun!185
+WS-0520-1,2025-05-20,Wholesale,Gift Box (3 bottles),6,9.8,58.8,Ledbury Deli (example),,,Apr-Jun!188
+WS-0520-1,2025-05-20,Wholesale,Medium Cider 500ml,18,2.66,47.88,Ledbury Deli (example),,,Apr-Jun!186
+WS-0520-3,2025-05-20,Wholesale,Damson Jam 340g,24,3.15,75.6,Malvern Larder (example),,,Apr-Jun!190
+WS-0520-3,2025-05-20,Wholesale,Hedgerow Chutney 300g,18,2.94,52.92,Malvern Larder (example),,,Apr-Jun!189
+WS-0520-3,2025-05-20,Wholesale,Medium Cider 500ml,18,2.66,47.88,Malvern Larder (example),,,Apr-Jun!191
+WEB-1163,2025-05-21,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!193
+WEB-1163,2025-05-21,Online shop,Dry Cider 500ml,2,3.6,7.2,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!192
+WEB-1163,2025-05-21,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!195
+WEB-1164,2025-05-21,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!196
+WEB-1165,2025-05-22,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!197
+WEB-1165,2025-05-22,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!199
+WEB-1165,2025-05-22,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!198
+WEB-1166,2025-05-22,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!202
+WEB-1166,2025-05-22,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!200
+WEB-1166,2025-05-22,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!201
+WEB-1167,2025-05-23,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!203
+WEB-1168,2025-05-24,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!205
+WEB-1168,2025-05-24,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!204
+WEB-1169,2025-05-24,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!207
+WEB-1169,2025-05-24,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!206
+WEB-1170,2025-05-24,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!208
+WEB-1171,2025-05-25,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Apr-Jun!210
+WEB-1171,2025-05-25,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!209
+WEB-1171,2025-05-25,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!211
+WEB-1172,2025-05-25,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!212
+WEB-1172,2025-05-25,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!214
+WEB-1172,2025-05-25,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!213
+WEB-1173,2025-05-25,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!215
+WEB-1174,2025-05-25,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Apr-Jun!216
+WEB-1175,2025-05-28,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!218
+WEB-1175,2025-05-28,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!217
+WEB-1176,2025-05-29,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!220
+WEB-1176,2025-05-29,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!219
+WEB-1172,2025-05-30,Online shop,Medium Cider 500ml,-1,3.8,-3.8,,,,Apr-Jun!221
+WEB-1177,2025-05-30,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Apr-Jun!223
+WEB-1177,2025-05-30,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!222
+WEB-1177,2025-05-30,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!224
+WEB-1178,2025-05-30,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!225
+MKT-20250531,2025-05-31,Farmers' market,Apple Juice 750ml,11,3.2,35.2,,,,Apr-Jun!229
+MKT-20250531,2025-05-31,Farmers' market,Damson Jam 340g,9,4.5,40.5,,,,Apr-Jun!230
+MKT-20250531,2025-05-31,Farmers' market,Dry Cider 500ml,13,3.6,46.8,,,,Apr-Jun!226
+MKT-20250531,2025-05-31,Farmers' market,Gift Box (3 bottles),1,14.0,14.0,,,,Apr-Jun!232
+MKT-20250531,2025-05-31,Farmers' market,Hedgerow Chutney 300g,5,4.2,21.0,,,,Apr-Jun!231
+MKT-20250531,2025-05-31,Farmers' market,Medium Cider 500ml,17,3.8,64.6,,,,Apr-Jun!227
+MKT-20250531,2025-05-31,Farmers' market,Perry 500ml,8,4.2,33.6,,,,Apr-Jun!228
+WEB-1179,2025-05-31,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!234
+WEB-1179,2025-05-31,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Apr-Jun!236
+WEB-1179,2025-05-31,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!233
+WEB-1180,2025-05-31,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!237
+WEB-1181,2025-05-31,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Apr-Jun!239
+WEB-1181,2025-05-31,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!241
+WEB-1181,2025-05-31,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!240
+WEB-1182,2025-05-31,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!243
+WEB-1182,2025-05-31,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!242
+WEB-1183,2025-06-01,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Apr-Jun!246
+WEB-1183,2025-06-01,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!245
+WEB-1184,2025-06-01,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!248
+WEB-1184,2025-06-01,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!247
+WEB-1185,2025-06-01,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!251
+WEB-1185,2025-06-01,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!249
+WEB-1185,2025-06-01,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!250
+WEB-1186,2025-06-01,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!253
+WEB-1186,2025-06-01,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!252
+WEB-1187,2025-06-02,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!255
+WEB-1187,2025-06-02,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!256
+WEB-1187,2025-06-02,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Apr-Jun!254
+WEB-1188,2025-06-02,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!257
+WEB-1188,2025-06-02,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!258
+WEB-1189,2025-06-03,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!260
+WEB-1189,2025-06-03,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!259
+WEB-1190,2025-06-03,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!261
+WEB-1190,2025-06-03,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Apr-Jun!262
+WS-0603-1,2025-06-03,Wholesale,Apple Juice 750ml,24,2.24,53.76,Ledbury Deli (example),,,Apr-Jun!263
+WS-0603-1,2025-06-03,Wholesale,Dry Cider 500ml,6,2.52,15.12,Ledbury Deli (example),,,Apr-Jun!265
+WS-0603-1,2025-06-03,Wholesale,Medium Cider 500ml,6,2.66,15.96,Ledbury Deli (example),,,Apr-Jun!264
+WEB-1191,2025-06-04,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!268
+WEB-1191,2025-06-04,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Apr-Jun!267
+WEB-1191,2025-06-04,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!266
+WEB-1192,2025-06-04,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!270
+WEB-1192,2025-06-04,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!272
+WEB-1192,2025-06-04,Online shop,Perry 500ml,3,4.2,12.6,,,Typed total was £13.60; qty × price = £12.60. Used qty × price.,Apr-Jun!271
+WEB-1193,2025-06-05,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!273
+WEB-1194,2025-06-05,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Apr-Jun!276
+WEB-1194,2025-06-05,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Apr-Jun!275
+WEB-1194,2025-06-05,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!274
+WEB-1195,2025-06-06,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!277
+WEB-1195,2025-06-06,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Apr-Jun!278
+WEB-1196,2025-06-06,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!280
+WEB-1196,2025-06-06,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!279
+WEB-1197,2025-06-06,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!283
+WEB-1197,2025-06-06,Online shop,Medium Cider 500ml,2,3.8,7.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!281
+WEB-1198,2025-06-06,Online shop,Apple Juice 750ml,3,3.2,9.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!285
+WEB-1198,2025-06-06,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!284
+WEB-1199,2025-06-07,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!287
+WEB-1200,2025-06-07,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!288
+WEB-1201,2025-06-09,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!290
+WEB-1201,2025-06-09,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Apr-Jun!289
+WEB-1201,2025-06-09,Online shop,Medium Cider 500ml,2,3.8,7.6,,,Typed total was £8.60; qty × price = £7.60. Used qty × price.,Apr-Jun!291
+WEB-1202,2025-06-10,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Apr-Jun!294
+WEB-1202,2025-06-10,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Apr-Jun!293
+WEB-1202,2025-06-10,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!292
+WEB-1203,2025-06-10,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!296
+WEB-1203,2025-06-10,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Apr-Jun!297
+WEB-1203,2025-06-10,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!295
+WEB-1204,2025-06-10,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Apr-Jun!300
+WEB-1204,2025-06-10,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!298
+WEB-1204,2025-06-10,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!299
+WS-0610-1,2025-06-10,Wholesale,Dry Cider 500ml,24,2.52,60.48,Ledbury Deli (example),,,Apr-Jun!302
+WS-0610-1,2025-06-10,Wholesale,Hedgerow Chutney 300g,18,2.94,52.92,Ledbury Deli (example),,,Apr-Jun!305
+WS-0610-1,2025-06-10,Wholesale,Medium Cider 500ml,12,2.66,31.92,Ledbury Deli (example),,,Apr-Jun!303
+WS-0610-1,2025-06-10,Wholesale,Perry 500ml,18,2.94,52.92,Ledbury Deli (example),,,Apr-Jun!301
+WS-0610-3,2025-06-10,Wholesale,Apple Juice 750ml,24,2.24,53.76,Malvern Larder (example),,,Apr-Jun!306
+WS-0610-3,2025-06-10,Wholesale,Dry Cider 500ml,24,2.52,60.48,Malvern Larder (example),,,Apr-Jun!309
+WS-0610-3,2025-06-10,Wholesale,Medium Cider 500ml,12,2.66,31.92,Malvern Larder (example),,,Apr-Jun!307
+WS-0610-3,2025-06-10,Wholesale,Perry 500ml,6,2.94,17.64,Malvern Larder (example),,,Apr-Jun!308
+WS-0610-5,2025-06-10,Wholesale,Apple Juice 750ml,12,2.24,26.88,Kington Village Shop (example),,,Apr-Jun!310
+WS-0610-5,2025-06-10,Wholesale,Medium Cider 500ml,12,2.66,31.92,Kington Village Shop (example),,,Apr-Jun!311
+WEB-1205,2025-06-11,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Apr-Jun!312
+WEB-1205,2025-06-11,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!313
+WEB-1206,2025-06-11,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!314
+WEB-1207,2025-06-12,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Apr-Jun!315
+WEB-1207,2025-06-12,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!316
+WEB-1208,2025-06-12,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!318
+WEB-1208,2025-06-12,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!317
+WEB-1209,2025-06-12,Online shop,Dry Cider 500ml,3,3.6,10.8,,,Typed total was £108.00; qty × price = £10.80. Used qty × price.,Apr-Jun!321
+WEB-1209,2025-06-12,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!319
+WEB-1209,2025-06-12,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!320
+WEB-1210,2025-06-12,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!322
+WEB-1210,2025-06-12,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Apr-Jun!323
+WEB-1211,2025-06-13,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Apr-Jun!324
+WEB-1211,2025-06-13,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!325
+WEB-1212,2025-06-13,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!326
+WEB-1213,2025-06-13,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!327
+MKT-20250614,2025-06-14,Farmers' market,Apple Juice 750ml,18,3.2,57.6,,,,Apr-Jun!331
+MKT-20250614,2025-06-14,Farmers' market,Damson Jam 340g,6,4.5,27.0,,,,Apr-Jun!332
+MKT-20250614,2025-06-14,Farmers' market,Dry Cider 500ml,23,3.6,82.8,,,,Apr-Jun!328
+MKT-20250614,2025-06-14,Farmers' market,Gift Box (3 bottles),5,14.0,70.0,,,,Apr-Jun!334
+MKT-20250614,2025-06-14,Farmers' market,Hedgerow Chutney 300g,1,4.2,4.2,,,,Apr-Jun!333
+MKT-20250614,2025-06-14,Farmers' market,Medium Cider 500ml,15,3.8,57.0,,,,Apr-Jun!329
+MKT-20250614,2025-06-14,Farmers' market,Perry 500ml,11,4.2,46.2,,,,Apr-Jun!330
+WEB-1214,2025-06-14,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!336
+WEB-1214,2025-06-14,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!337
+WEB-1214,2025-06-14,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!335
+WEB-1215,2025-06-16,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Apr-Jun!340
+WEB-1215,2025-06-16,Online shop,Damson Jam 340g,1,4.5,4.5,,,Typed total was £45.00; qty × price = £4.50. Used qty × price.,Apr-Jun!339
+WEB-1215,2025-06-16,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!338
+WEB-1216,2025-06-17,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!343
+WEB-1216,2025-06-17,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!342
+WEB-1216,2025-06-17,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!341
+WEB-1217,2025-06-18,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!344
+WEB-1217,2025-06-18,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!345
+WEB-1218,2025-06-20,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Apr-Jun!346
+WEB-1218,2025-06-20,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!347
+WEB-1219,2025-06-20,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!349
+WEB-1219,2025-06-20,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!348
+WEB-1220,2025-06-21,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!350
+WEB-1220,2025-06-21,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!351
+WEB-1220,2025-06-21,Online shop,Perry 500ml,2,4.2,8.4,,,,Apr-Jun!352
+WEB-1221,2025-06-23,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!353
+WEB-1222,2025-06-23,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Apr-Jun!356
+WEB-1222,2025-06-23,Online shop,Dry Cider 500ml,2,3.6,7.2,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!354
+WEB-1222,2025-06-23,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Apr-Jun!355
+WEB-1223,2025-06-24,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!358
+WEB-1223,2025-06-24,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!357
+WEB-1224,2025-06-24,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!359
+WEB-1224,2025-06-24,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!360
+WEB-1224,2025-06-24,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Apr-Jun!362
+WS-0624-4,2025-06-24,Wholesale,Apple Juice 750ml,12,2.24,26.88,Bromyard Stores (example),,,Apr-Jun!363
+WS-0624-4,2025-06-24,Wholesale,Damson Jam 340g,24,3.15,75.6,Bromyard Stores (example),,,Apr-Jun!364
+WS-0624-4,2025-06-24,Wholesale,Dry Cider 500ml,18,2.52,45.36,Bromyard Stores (example),,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Apr-Jun!365
+WEB-1225,2025-06-25,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Apr-Jun!366
+WEB-1226,2025-06-26,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!367
+WEB-1227,2025-06-26,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!368
+WEB-1228,2025-06-26,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Apr-Jun!371
+WEB-1228,2025-06-26,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!370
+WEB-1228,2025-06-26,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!369
+WEB-1229,2025-06-27,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Apr-Jun!372
+WEB-1229,2025-06-27,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Apr-Jun!374
+WEB-1229,2025-06-27,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!373
+WEB-1230,2025-06-27,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!375
+WEB-1230,2025-06-27,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!376
+WEB-1230,2025-06-27,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!377
+WEB-1231,2025-06-27,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!379
+WEB-1231,2025-06-27,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Apr-Jun!380
+WEB-1231,2025-06-27,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!378
+MKT-20250628,2025-06-28,Farmers' market,Apple Juice 750ml,10,3.2,32.0,,,,Apr-Jun!384
+MKT-20250628,2025-06-28,Farmers' market,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!385
+MKT-20250628,2025-06-28,Farmers' market,Dry Cider 500ml,15,3.6,54.0,,,,Apr-Jun!381
+MKT-20250628,2025-06-28,Farmers' market,Gift Box (3 bottles),3,14.0,42.0,,,,Apr-Jun!387
+MKT-20250628,2025-06-28,Farmers' market,Hedgerow Chutney 300g,4,4.2,16.8,,,,Apr-Jun!386
+MKT-20250628,2025-06-28,Farmers' market,Medium Cider 500ml,27,3.8,102.6,,,,Apr-Jun!382
+MKT-20250628,2025-06-28,Farmers' market,Perry 500ml,12,4.2,50.4,,,,Apr-Jun!383
+WEB-1232,2025-06-28,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Apr-Jun!388
+WEB-1232,2025-06-28,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!389
+WEB-1233,2025-06-28,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Apr-Jun!390
+WEB-1233,2025-06-28,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!391
+WEB-1234,2025-06-28,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Apr-Jun!392
+WEB-1235,2025-06-28,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Apr-Jun!395
+WEB-1235,2025-06-28,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Apr-Jun!394
+WEB-1235,2025-06-28,Online shop,Perry 500ml,1,4.2,4.2,,,,Apr-Jun!393
+WEB-1236,2025-06-28,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!396
+WEB-1237,2025-06-29,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Apr-Jun!397
+WEB-1237,2025-06-29,Online shop,Perry 500ml,3,4.2,12.6,,,,Apr-Jun!398
+WEB-1238,2025-06-29,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Apr-Jun!402
+WEB-1238,2025-06-29,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Apr-Jun!403
+WEB-1238,2025-06-29,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Apr-Jun!399
+WEB-1239,2025-07-01,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!4
+WEB-1239,2025-07-01,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!5
+WS-0701-3,2025-07-01,Wholesale,Apple Juice 750ml,12,2.24,26.88,Malvern Larder (example),,,Jul-Sep!6
+WS-0701-3,2025-07-01,Wholesale,Dry Cider 500ml,24,2.52,60.48,Malvern Larder (example),,,Jul-Sep!7
+WS-0701-3,2025-07-01,Wholesale,Hedgerow Chutney 300g,12,2.94,35.28,Malvern Larder (example),,,Jul-Sep!9
+WS-0701-3,2025-07-01,Wholesale,Medium Cider 500ml,6,2.66,15.96,Malvern Larder (example),,,Jul-Sep!8
+WEB-1240,2025-07-02,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Jul-Sep!10
+WEB-1240,2025-07-02,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!11
+WEB-1241,2025-07-02,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!13
+WEB-1241,2025-07-02,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!12
+WEB-1242,2025-07-05,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!14
+WEB-1242,2025-07-05,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!15
+WEB-1243,2025-07-05,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!16
+WEB-1244,2025-07-06,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!18
+WEB-1244,2025-07-06,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!19
+WEB-1244,2025-07-06,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jul-Sep!17
+WEB-1240,2025-07-07,Online shop,Gift Box (3 bottles),-1,14.0,-14.0,,,,Jul-Sep!20
+WEB-1245,2025-07-07,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!21
+WEB-1246,2025-07-09,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!22
+WEB-1247,2025-07-10,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!23
+WEB-1247,2025-07-10,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!25
+WEB-1247,2025-07-10,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!24
+WEB-1248,2025-07-11,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!27
+WEB-1248,2025-07-11,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!26
+MKT-20250712,2025-07-12,Farmers' market,Apple Juice 750ml,23,3.2,73.6,,,,Jul-Sep!33
+MKT-20250712,2025-07-12,Farmers' market,Damson Jam 340g,7,4.5,31.5,,,,Jul-Sep!34
+MKT-20250712,2025-07-12,Farmers' market,Dry Cider 500ml,24,3.6,86.4,,,,Jul-Sep!29
+MKT-20250712,2025-07-12,Farmers' market,Gift Box (3 bottles),3,14.0,42.0,,,,Jul-Sep!36
+MKT-20250712,2025-07-12,Farmers' market,Hedgerow Chutney 300g,4,4.2,16.8,,,,Jul-Sep!35
+MKT-20250712,2025-07-12,Farmers' market,Medium Cider 500ml,21,3.8,79.8,,,,Jul-Sep!30
+MKT-20250712,2025-07-12,Farmers' market,Perry 500ml,11,4.2,46.2,,,,Jul-Sep!31
+WEB-1249,2025-07-12,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!38
+WEB-1249,2025-07-12,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!37
+WEB-1249,2025-07-12,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!39
+WEB-1250,2025-07-12,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!42
+WEB-1250,2025-07-12,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!41
+WEB-1250,2025-07-12,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!40
+WEB-1251,2025-07-12,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!43
+WEB-1252,2025-07-12,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!45
+WEB-1252,2025-07-12,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!46
+WEB-1252,2025-07-12,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!44
+WEB-1253,2025-07-13,Online shop,Apple Juice 750ml,3,3.2,9.6,,,Typed total was £10.60; qty × price = £9.60. Used qty × price.,Jul-Sep!47
+WEB-1254,2025-07-13,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jul-Sep!49
+WEB-1254,2025-07-13,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!48
+WEB-1246,2025-07-14,Online shop,Apple Juice 750ml,-1,3.2,-3.2,,,,Jul-Sep!50
+WEB-1255,2025-07-14,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!51
+WEB-1255,2025-07-14,Online shop,Dry Cider 500ml,3,3.6,10.8,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jul-Sep!52
+WEB-1256,2025-07-14,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!55
+WEB-1256,2025-07-14,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!53
+WEB-1256,2025-07-14,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!54
+WEB-1257,2025-07-15,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!57
+WEB-1257,2025-07-15,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!56
+WS-0715-5,2025-07-15,Wholesale,Apple Juice 750ml,24,2.24,53.76,Kington Village Shop (example),,,Jul-Sep!60
+WS-0715-5,2025-07-15,Wholesale,Dry Cider 500ml,12,2.52,30.24,Kington Village Shop (example),,,Jul-Sep!58
+WS-0715-5,2025-07-15,Wholesale,Gift Box (3 bottles),6,9.8,58.8,Kington Village Shop (example),,,Jul-Sep!61
+WS-0715-5,2025-07-15,Wholesale,Perry 500ml,12,2.94,35.28,Kington Village Shop (example),,,Jul-Sep!59
+WEB-1258,2025-07-16,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!62
+WEB-1258,2025-07-16,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!63
+WEB-1259,2025-07-16,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!64
+WEB-1259,2025-07-16,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jul-Sep!66
+WEB-1259,2025-07-16,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!65
+WEB-1260,2025-07-17,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!69
+WEB-1260,2025-07-17,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!68
+WEB-1260,2025-07-17,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!67
+WEB-1261,2025-07-17,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!72
+WEB-1261,2025-07-17,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!70
+WEB-1261,2025-07-17,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jul-Sep!71
+WEB-1262,2025-07-18,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!74
+WEB-1262,2025-07-18,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!73
+WEB-1263,2025-07-18,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!76
+WEB-1263,2025-07-18,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!75
+WEB-1264,2025-07-18,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!77
+WEB-1265,2025-07-20,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!79
+WEB-1265,2025-07-20,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!80
+WEB-1265,2025-07-20,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!78
+WEB-1266,2025-07-20,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!81
+WEB-1266,2025-07-20,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!82
+WEB-1267,2025-07-21,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!85
+WEB-1267,2025-07-21,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!83
+WEB-1267,2025-07-21,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!84
+WEB-1268,2025-07-22,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!86
+WEB-1264,2025-07-23,Online shop,Perry 500ml,-1,4.2,-4.2,,,,Jul-Sep!87
+WEB-1269,2025-07-23,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!89
+WEB-1269,2025-07-23,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!88
+WEB-1270,2025-07-23,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jul-Sep!90
+WEB-1270,2025-07-23,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!91
+WEB-1270,2025-07-23,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!92
+WEB-1271,2025-07-23,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jul-Sep!95
+WEB-1271,2025-07-23,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!93
+WEB-1271,2025-07-23,Online shop,Medium Cider 500ml,3,3.8,11.4,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jul-Sep!94
+WEB-1272,2025-07-24,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!97
+WEB-1272,2025-07-24,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!96
+WEB-1273,2025-07-24,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!99
+WEB-1273,2025-07-24,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!98
+WEB-1273,2025-07-24,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!100
+WEB-1274,2025-07-25,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!102
+WEB-1274,2025-07-25,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!101
+MKT-20250726,2025-07-26,Farmers' market,Apple Juice 750ml,21,3.2,67.2,,,,Jul-Sep!106
+MKT-20250726,2025-07-26,Farmers' market,Damson Jam 340g,11,4.5,49.5,,,,Jul-Sep!107
+MKT-20250726,2025-07-26,Farmers' market,Dry Cider 500ml,21,3.6,75.6,,,,Jul-Sep!103
+MKT-20250726,2025-07-26,Farmers' market,Gift Box (3 bottles),1,14.0,14.0,,,,Jul-Sep!109
+MKT-20250726,2025-07-26,Farmers' market,Hedgerow Chutney 300g,7,4.2,29.4,,,,Jul-Sep!108
+MKT-20250726,2025-07-26,Farmers' market,Medium Cider 500ml,27,3.8,102.6,,,,Jul-Sep!104
+MKT-20250726,2025-07-26,Farmers' market,Perry 500ml,14,4.2,58.8,,,,Jul-Sep!105
+WEB-1275,2025-07-26,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!110
+WEB-1275,2025-07-26,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!111
+WEB-1275,2025-07-26,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!112
+WEB-1276,2025-07-27,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!114
+WEB-1276,2025-07-27,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!115
+WEB-1276,2025-07-27,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!113
+WEB-1277,2025-07-28,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!116
+WEB-1278,2025-07-29,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!119
+WEB-1278,2025-07-29,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!117
+WEB-1278,2025-07-29,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!118
+WS-0729-1,2025-07-29,Wholesale,Apple Juice 750ml,6,2.24,13.44,Ledbury Deli (example),,,Jul-Sep!122
+WS-0729-1,2025-07-29,Wholesale,Medium Cider 500ml,12,2.66,31.92,Ledbury Deli (example),,,Jul-Sep!121
+WS-0729-1,2025-07-29,Wholesale,Perry 500ml,6,2.94,17.64,Ledbury Deli (example),,,Jul-Sep!120
+WS-0729-3,2025-07-29,Wholesale,Medium Cider 500ml,24,2.66,63.84,Malvern Larder (example),,,Jul-Sep!123
+WS-0729-3,2025-07-29,Wholesale,Perry 500ml,18,2.94,52.92,Malvern Larder (example),,,Jul-Sep!124
+WS-0729-5,2025-07-29,Wholesale,Apple Juice 750ml,24,2.24,53.76,Kington Village Shop (example),,,Jul-Sep!125
+WS-0729-5,2025-07-29,Wholesale,Dry Cider 500ml,12,2.52,30.24,Kington Village Shop (example),,,Jul-Sep!128
+WS-0729-5,2025-07-29,Wholesale,Medium Cider 500ml,12,2.66,31.92,Kington Village Shop (example),,,Jul-Sep!127
+WS-0729-5,2025-07-29,Wholesale,Perry 500ml,18,2.94,52.92,Kington Village Shop (example),,,Jul-Sep!126
+WEB-1279,2025-07-31,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!129
+WEB-1280,2025-07-31,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!131
+WEB-1280,2025-07-31,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!130
+WEB-1281,2025-08-02,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!135
+WEB-1281,2025-08-02,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!134
+WEB-1281,2025-08-02,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!133
+WEB-1282,2025-08-04,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!137
+WEB-1282,2025-08-04,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!136
+WEB-1283,2025-08-05,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jul-Sep!138
+WEB-1284,2025-08-05,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!140
+WS-0805-1,2025-08-05,Wholesale,Apple Juice 750ml,12,2.24,26.88,Ledbury Deli (example),,,Jul-Sep!143
+WS-0805-1,2025-08-05,Wholesale,Dry Cider 500ml,24,2.52,60.48,Ledbury Deli (example),,,Jul-Sep!141
+WS-0805-1,2025-08-05,Wholesale,Perry 500ml,18,2.94,52.92,Ledbury Deli (example),,,Jul-Sep!142
+WEB-1285,2025-08-07,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!145
+WEB-1285,2025-08-07,Online shop,Medium Cider 500ml,1,3.8,3.8,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jul-Sep!146
+WEB-1285,2025-08-07,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!144
+WEB-1286,2025-08-07,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jul-Sep!148
+WEB-1286,2025-08-07,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!147
+WEB-1287,2025-08-08,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!150
+WEB-1287,2025-08-08,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!151
+WEB-1287,2025-08-08,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!149
+WEB-1288,2025-08-08,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!154
+WEB-1288,2025-08-08,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!153
+WEB-1288,2025-08-08,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!152
+WEB-1289,2025-08-08,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!156
+WEB-1289,2025-08-08,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!155
+WEB-1289,2025-08-08,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!157
+MKT-20250809,2025-08-09,Farmers' market,Apple Juice 750ml,9,3.2,28.8,,,,Jul-Sep!161
+MKT-20250809,2025-08-09,Farmers' market,Damson Jam 340g,5,4.5,22.5,,,,Jul-Sep!162
+MKT-20250809,2025-08-09,Farmers' market,Dry Cider 500ml,15,3.6,54.0,,,,Jul-Sep!158
+MKT-20250809,2025-08-09,Farmers' market,Gift Box (3 bottles),2,14.0,28.0,,,,Jul-Sep!164
+MKT-20250809,2025-08-09,Farmers' market,Hedgerow Chutney 300g,5,4.2,21.0,,,,Jul-Sep!163
+MKT-20250809,2025-08-09,Farmers' market,Medium Cider 500ml,25,3.8,95.0,,,,Jul-Sep!159
+MKT-20250809,2025-08-09,Farmers' market,Perry 500ml,10,4.2,42.0,,,,Jul-Sep!160
+WEB-1290,2025-08-09,Online shop,Apple Juice 750ml,2,3.2,6.4,,,Typed total was £64.00; qty × price = £6.40. Used qty × price.,Jul-Sep!166
+WEB-1290,2025-08-09,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!165
+WEB-1291,2025-08-09,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!167
+WEB-1292,2025-08-09,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,Typed total was £126.00; qty × price = £12.60. Used qty × price.,Jul-Sep!169
+WEB-1292,2025-08-09,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!168
+WEB-1292,2025-08-09,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!170
+WEB-1293,2025-08-09,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!172
+WEB-1293,2025-08-09,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Jul-Sep!171
+WEB-1293,2025-08-09,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!173
+WEB-1294,2025-08-10,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!174
+WEB-1294,2025-08-10,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!175
+WEB-1294,2025-08-10,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!176
+WEB-1295,2025-08-10,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!177
+WEB-1295,2025-08-10,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!178
+WEB-1295,2025-08-10,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!179
+WEB-1296,2025-08-11,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!182
+WEB-1296,2025-08-11,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!180
+WEB-1297,2025-08-12,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!184
+WEB-1297,2025-08-12,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!183
+WEB-1297,2025-08-12,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!185
+WS-0812-1,2025-08-12,Wholesale,Apple Juice 750ml,6,2.24,13.44,Ledbury Deli (example),,,Jul-Sep!188
+WS-0812-1,2025-08-12,Wholesale,Dry Cider 500ml,18,2.52,45.36,Ledbury Deli (example),,,Jul-Sep!187
+WS-0812-1,2025-08-12,Wholesale,Medium Cider 500ml,12,2.66,31.92,Ledbury Deli (example),,,Jul-Sep!186
+WS-0812-4,2025-08-12,Wholesale,Damson Jam 340g,12,3.15,37.8,Bromyard Stores (example),,,Jul-Sep!189
+WS-0812-4,2025-08-12,Wholesale,Dry Cider 500ml,24,2.52,60.48,Bromyard Stores (example),,,Jul-Sep!190
+WEB-1298,2025-08-13,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!191
+WEB-1299,2025-08-14,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!192
+WEB-1299,2025-08-14,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!193
+WEB-1299,2025-08-14,Online shop,Perry 500ml,3,4.2,12.6,,,Typed total was £126.00; qty × price = £12.60. Used qty × price.,Jul-Sep!194
+WEB-1300,2025-08-14,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!195
+WEB-1300,2025-08-14,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!196
+WEB-1300,2025-08-14,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!197
+WEB-1301,2025-08-15,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!199
+WEB-1301,2025-08-15,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!198
+WEB-1301,2025-08-15,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jul-Sep!200
+WEB-1302,2025-08-15,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!201
+WEB-1303,2025-08-16,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!202
+WEB-1303,2025-08-16,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!203
+WEB-1304,2025-08-16,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!204
+WEB-1305,2025-08-16,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!206
+WEB-1305,2025-08-16,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!205
+WEB-1306,2025-08-16,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!207
+WEB-1307,2025-08-17,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!210
+WEB-1307,2025-08-17,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!209
+WEB-1308,2025-08-18,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!211
+WEB-1309,2025-08-18,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jul-Sep!213
+WEB-1309,2025-08-18,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!212
+WEB-1310,2025-08-18,Online shop,Dry Cider 500ml,1,3.6,3.6,,,Typed total was £4.60; qty × price = £3.60. Used qty × price.,Jul-Sep!214
+WEB-1311,2025-08-19,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!215
+WEB-1311,2025-08-19,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!216
+WEB-1312,2025-08-19,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!218
+WEB-1313,2025-08-20,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!219
+WEB-1314,2025-08-22,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!221
+WEB-1314,2025-08-22,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!220
+MKT-20250823,2025-08-23,Farmers' market,Apple Juice 750ml,14,3.2,44.8,,,,Jul-Sep!226
+MKT-20250823,2025-08-23,Farmers' market,Damson Jam 340g,8,4.5,36.0,,,,Jul-Sep!227
+MKT-20250823,2025-08-23,Farmers' market,Dry Cider 500ml,25,3.6,90.0,,,,Jul-Sep!223
+MKT-20250823,2025-08-23,Farmers' market,Gift Box (3 bottles),4,14.0,56.0,,,,Jul-Sep!229
+MKT-20250823,2025-08-23,Farmers' market,Hedgerow Chutney 300g,6,4.2,25.2,,,,Jul-Sep!228
+MKT-20250823,2025-08-23,Farmers' market,Medium Cider 500ml,17,3.8,64.6,,,,Jul-Sep!224
+MKT-20250823,2025-08-23,Farmers' market,Perry 500ml,15,4.2,63.0,,,,Jul-Sep!225
+WEB-1315,2025-08-23,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jul-Sep!231
+WEB-1315,2025-08-23,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!230
+WEB-1315,2025-08-23,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!232
+WEB-1316,2025-08-23,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!234
+WEB-1316,2025-08-23,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!233
+WEB-1317,2025-08-23,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jul-Sep!235
+WEB-1317,2025-08-23,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!236
+WEB-1318,2025-08-24,Online shop,Dry Cider 500ml,1,3.6,3.6,,,Typed total was £36.00; qty × price = £3.60. Used qty × price.,Jul-Sep!239
+WEB-1318,2025-08-24,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!238
+WEB-1319,2025-08-25,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!242
+WEB-1319,2025-08-25,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!241
+WEB-1320,2025-08-26,Online shop,Apple Juice 750ml,3,3.2,9.6,,,Typed total was £10.60; qty × price = £9.60. Used qty × price.,Jul-Sep!245
+WEB-1320,2025-08-26,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!243
+WEB-1320,2025-08-26,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!244
+WEB-1321,2025-08-26,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!248
+WEB-1321,2025-08-26,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!247
+WEB-1321,2025-08-26,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!246
+WEB-1322,2025-08-26,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!250
+WEB-1322,2025-08-26,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!249
+WEB-1322,2025-08-26,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!251
+WEB-1323,2025-08-26,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!252
+WEB-1324,2025-08-26,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!255
+WEB-1324,2025-08-26,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!253
+WEB-1324,2025-08-26,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!254
+WS-0826-5,2025-08-26,Wholesale,Dry Cider 500ml,6,2.52,15.12,Kington Village Shop (example),,,Jul-Sep!256
+WS-0826-5,2025-08-26,Wholesale,Medium Cider 500ml,6,2.66,15.96,Kington Village Shop (example),,,Jul-Sep!257
+WEB-1325,2025-08-27,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!258
+WEB-1325,2025-08-27,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!259
+WEB-1325,2025-08-27,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!260
+WEB-1326,2025-08-30,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!262
+WEB-1326,2025-08-30,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!261
+WEB-1327,2025-08-31,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!263
+WEB-1328,2025-08-31,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!264
+WEB-1328,2025-08-31,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!266
+WEB-1328,2025-08-31,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!265
+WEB-1329,2025-08-31,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!268
+WEB-1329,2025-08-31,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jul-Sep!267
+WEB-1330,2025-09-01,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!270
+WEB-1331,2025-09-02,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!271
+WS-0902-5,2025-09-02,Wholesale,Apple Juice 750ml,12,2.24,26.88,Kington Village Shop (example),,,Jul-Sep!273
+WS-0902-5,2025-09-02,Wholesale,Hedgerow Chutney 300g,12,2.94,35.28,Kington Village Shop (example),,,Jul-Sep!272
+WEB-1332,2025-09-03,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!274
+WEB-1332,2025-09-03,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!275
+WEB-1333,2025-09-03,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!277
+WEB-1333,2025-09-03,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!276
+WEB-1334,2025-09-03,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!278
+WEB-1334,2025-09-03,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!279
+WEB-1335,2025-09-04,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!280
+WEB-1335,2025-09-04,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!281
+WEB-1336,2025-09-05,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!282
+MKT-20250906,2025-09-06,Farmers' market,Apple Juice 750ml,9,3.2,28.8,,,,Jul-Sep!286
+MKT-20250906,2025-09-06,Farmers' market,Damson Jam 340g,7,4.5,31.5,,,,Jul-Sep!287
+MKT-20250906,2025-09-06,Farmers' market,Dry Cider 500ml,15,3.6,54.0,,,,Jul-Sep!283
+MKT-20250906,2025-09-06,Farmers' market,Gift Box (3 bottles),3,14.0,42.0,,,,Jul-Sep!290
+MKT-20250906,2025-09-06,Farmers' market,Hedgerow Chutney 300g,12,4.2,50.4,,,,Jul-Sep!289
+MKT-20250906,2025-09-06,Farmers' market,Medium Cider 500ml,20,3.8,76.0,,,,Jul-Sep!284
+MKT-20250906,2025-09-06,Farmers' market,Perry 500ml,11,4.2,46.2,,,,Jul-Sep!285
+WEB-1337,2025-09-07,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!291
+WEB-1338,2025-09-07,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!292
+WEB-1339,2025-09-07,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!293
+WEB-1340,2025-09-08,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jul-Sep!295
+WEB-1340,2025-09-08,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jul-Sep!296
+WEB-1340,2025-09-08,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!294
+WEB-1341,2025-09-08,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Jul-Sep!297
+WEB-1341,2025-09-08,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!298
+WEB-1342,2025-09-08,Online shop,Apple Juice 750ml,3,3.2,9.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jul-Sep!301
+WEB-1342,2025-09-08,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!299
+WEB-1342,2025-09-08,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!300
+WS-0909-2,2025-09-09,Wholesale,Apple Juice 750ml,6,2.24,13.44,Ross Farm Shop (example),,Typed total was £134.40; qty × price = £13.44. Used qty × price.,Jul-Sep!303
+WS-0909-2,2025-09-09,Wholesale,Damson Jam 340g,24,3.15,75.6,Ross Farm Shop (example),,,Jul-Sep!302
+WEB-1343,2025-09-10,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!306
+WEB-1343,2025-09-10,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!305
+WEB-1343,2025-09-10,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!304
+WEB-1344,2025-09-11,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jul-Sep!307
+WEB-1345,2025-09-11,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!308
+WEB-1346,2025-09-12,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!309
+WEB-1347,2025-09-13,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!310
+WEB-1347,2025-09-13,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!311
+WEB-1348,2025-09-14,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!313
+WEB-1348,2025-09-14,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!312
+WEB-1349,2025-09-14,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Jul-Sep!314
+WEB-1349,2025-09-14,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!315
+WEB-1350,2025-09-14,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Jul-Sep!317
+WEB-1350,2025-09-14,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!316
+WEB-1351,2025-09-15,Online shop,Apple Juice 750ml,3,3.2,9.6,,,Typed total was £10.60; qty × price = £9.60. Used qty × price.,Jul-Sep!318
+WEB-1352,2025-09-17,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!319
+WEB-1352,2025-09-17,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!321
+WEB-1352,2025-09-17,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!320
+WEB-1353,2025-09-18,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!322
+WEB-1354,2025-09-19,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!325
+WEB-1354,2025-09-19,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!323
+WEB-1354,2025-09-19,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!324
+MKT-20250920,2025-09-20,Farmers' market,Apple Juice 750ml,10,3.2,32.0,,,,Jul-Sep!330
+MKT-20250920,2025-09-20,Farmers' market,Damson Jam 340g,10,4.5,45.0,,,,Jul-Sep!331
+MKT-20250920,2025-09-20,Farmers' market,Dry Cider 500ml,17,3.6,61.2,,,,Jul-Sep!326
+MKT-20250920,2025-09-20,Farmers' market,Gift Box (3 bottles),1,14.0,14.0,,,,Jul-Sep!333
+MKT-20250920,2025-09-20,Farmers' market,Hedgerow Chutney 300g,9,4.2,37.8,,,,Jul-Sep!332
+MKT-20250920,2025-09-20,Farmers' market,Medium Cider 500ml,22,3.8,83.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jul-Sep!328
+MKT-20250920,2025-09-20,Farmers' market,Perry 500ml,7,4.2,29.4,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jul-Sep!329
+WEB-1355,2025-09-20,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!335
+WEB-1355,2025-09-20,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!334
+WEB-1355,2025-09-20,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jul-Sep!336
+WEB-1356,2025-09-21,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!339
+WEB-1356,2025-09-21,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!337
+WEB-1357,2025-09-21,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!342
+WEB-1357,2025-09-21,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!343
+WEB-1357,2025-09-21,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!340
+WEB-1358,2025-09-22,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Jul-Sep!344
+WEB-1358,2025-09-22,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Jul-Sep!345
+WEB-1358,2025-09-22,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!346
+WEB-1359,2025-09-23,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Jul-Sep!349
+WEB-1359,2025-09-23,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!347
+WEB-1359,2025-09-23,Online shop,Perry 500ml,1,4.2,4.2,,,,Jul-Sep!348
+WS-0923-1,2025-09-23,Wholesale,Apple Juice 750ml,6,2.24,13.44,Ledbury Deli (example),,,Jul-Sep!351
+WS-0923-1,2025-09-23,Wholesale,Damson Jam 340g,24,3.15,75.6,Ledbury Deli (example),,,Jul-Sep!352
+WS-0923-1,2025-09-23,Wholesale,Hedgerow Chutney 300g,24,2.94,70.56,Ledbury Deli (example),,,Jul-Sep!350
+WEB-1360,2025-09-24,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!354
+WEB-1360,2025-09-24,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!355
+WEB-1360,2025-09-24,Online shop,Perry 500ml,3,4.2,12.6,,,,Jul-Sep!353
+WEB-1361,2025-09-24,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!357
+WEB-1361,2025-09-24,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!356
+WEB-1361,2025-09-24,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!358
+WEB-1362,2025-09-24,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Jul-Sep!360
+WEB-1362,2025-09-24,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!359
+WEB-1363,2025-09-25,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Jul-Sep!361
+WEB-1364,2025-09-26,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!363
+WEB-1364,2025-09-26,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Jul-Sep!362
+WEB-1365,2025-09-26,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Jul-Sep!366
+WEB-1365,2025-09-26,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Jul-Sep!365
+WEB-1365,2025-09-26,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!364
+WEB-1366,2025-09-27,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Jul-Sep!367
+WEB-1366,2025-09-27,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Jul-Sep!368
+WEB-1367,2025-09-27,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Jul-Sep!369
+WEB-1367,2025-09-27,Online shop,Medium Cider 500ml,2,3.8,7.6,,,Typed total was £76.00; qty × price = £7.60. Used qty × price.,Jul-Sep!370
+WEB-1368,2025-09-28,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Jul-Sep!371
+WEB-1368,2025-09-28,Online shop,Perry 500ml,2,4.2,8.4,,,,Jul-Sep!372
+WEB-1369,2025-09-29,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Jul-Sep!373
+WS-0930-2,2025-09-30,Wholesale,Apple Juice 750ml,6,2.24,13.44,Ross Farm Shop (example),,,Jul-Sep!374
+WS-0930-2,2025-09-30,Wholesale,Dry Cider 500ml,6,2.52,15.12,Ross Farm Shop (example),,,Jul-Sep!375
+WS-0930-2,2025-09-30,Wholesale,Perry 500ml,18,2.94,52.92,Ross Farm Shop (example),,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Jul-Sep!376
+WEB-1370,2025-10-03,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!5
+WEB-1370,2025-10-03,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,Typed total was £84.00; qty × price = £8.40. Used qty × price.,Oct-Dec 2025!4
+WEB-1371,2025-10-03,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!8
+WEB-1371,2025-10-03,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!7
+WEB-1371,2025-10-03,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!6
+MKT-20251004,2025-10-04,Farmers' market,Apple Juice 750ml,20,3.2,64.0,,,,Oct-Dec 2025!12
+MKT-20251004,2025-10-04,Farmers' market,Damson Jam 340g,19,4.5,85.5,,,,Oct-Dec 2025!14
+MKT-20251004,2025-10-04,Farmers' market,Dry Cider 500ml,18,3.6,64.8,,,,Oct-Dec 2025!9
+MKT-20251004,2025-10-04,Farmers' market,Gift Box (3 bottles),7,14.0,98.0,,,,Oct-Dec 2025!17
+MKT-20251004,2025-10-04,Farmers' market,Hedgerow Chutney 300g,16,4.2,67.2,,,,Oct-Dec 2025!16
+MKT-20251004,2025-10-04,Farmers' market,Medium Cider 500ml,16,3.8,60.8,,,,Oct-Dec 2025!10
+MKT-20251004,2025-10-04,Farmers' market,Perry 500ml,8,4.2,33.6,,,,Oct-Dec 2025!11
+WEB-1372,2025-10-04,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!20
+WEB-1372,2025-10-04,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!19
+WEB-1372,2025-10-04,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!18
+WEB-1373,2025-10-05,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!21
+WEB-1373,2025-10-05,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!22
+WEB-1374,2025-10-06,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!23
+WEB-1374,2025-10-06,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!25
+WEB-1374,2025-10-06,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!24
+WEB-1375,2025-10-07,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!28
+WEB-1375,2025-10-07,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!26
+WEB-1375,2025-10-07,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!27
+WEB-1376,2025-10-07,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!30
+WEB-1376,2025-10-07,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!29
+WS-1007-2,2025-10-07,Wholesale,Apple Juice 750ml,12,2.24,26.88,Ross Farm Shop (example),,,Oct-Dec 2025!31
+WS-1007-2,2025-10-07,Wholesale,Dry Cider 500ml,12,2.52,30.24,Ross Farm Shop (example),,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!34
+WS-1007-2,2025-10-07,Wholesale,Gift Box (3 bottles),12,9.8,117.6,Ross Farm Shop (example),,,Oct-Dec 2025!33
+WS-1007-2,2025-10-07,Wholesale,Perry 500ml,24,2.94,70.56,Ross Farm Shop (example),,,Oct-Dec 2025!32
+WEB-1377,2025-10-08,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!35
+WEB-1378,2025-10-09,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!36
+WEB-1379,2025-10-10,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!38
+WEB-1379,2025-10-10,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!37
+WEB-1380,2025-10-13,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!39
+WEB-1381,2025-10-14,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!40
+WEB-1381,2025-10-14,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!41
+WS-1014-1,2025-10-14,Wholesale,Apple Juice 750ml,18,2.24,40.32,Ledbury Deli (example),,,Oct-Dec 2025!43
+WS-1014-1,2025-10-14,Wholesale,Hedgerow Chutney 300g,12,2.94,35.28,Ledbury Deli (example),,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!42
+WEB-1382,2025-10-15,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!44
+WEB-1383,2025-10-16,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!46
+WEB-1383,2025-10-16,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!45
+WEB-1383,2025-10-16,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!47
+WEB-1384,2025-10-16,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!50
+WEB-1384,2025-10-16,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!48
+WEB-1384,2025-10-16,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!49
+WEB-1385,2025-10-17,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!51
+WEB-1385,2025-10-17,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!52
+WEB-1385,2025-10-17,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!53
+WEB-1386,2025-10-17,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!54
+MKT-20251018,2025-10-18,Farmers' market,Apple Juice 750ml,14,3.2,44.8,,,,Oct-Dec 2025!58
+MKT-20251018,2025-10-18,Farmers' market,Damson Jam 340g,11,4.5,49.5,,,,Oct-Dec 2025!59
+MKT-20251018,2025-10-18,Farmers' market,Dry Cider 500ml,14,3.6,50.4,,,,Oct-Dec 2025!55
+MKT-20251018,2025-10-18,Farmers' market,Gift Box (3 bottles),6,14.0,84.0,,,,Oct-Dec 2025!62
+MKT-20251018,2025-10-18,Farmers' market,Hedgerow Chutney 300g,9,4.2,37.8,,,,Oct-Dec 2025!60
+MKT-20251018,2025-10-18,Farmers' market,Medium Cider 500ml,17,3.8,64.6,,,,Oct-Dec 2025!56
+MKT-20251018,2025-10-18,Farmers' market,Perry 500ml,6,4.2,25.2,,,,Oct-Dec 2025!57
+WEB-1387,2025-10-18,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!63
+WEB-1388,2025-10-20,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!64
+WEB-1389,2025-10-20,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!65
+WEB-1390,2025-10-20,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!68
+WEB-1390,2025-10-20,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!66
+WEB-1390,2025-10-20,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!67
+WEB-1391,2025-10-20,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!69
+WEB-1392,2025-10-21,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!70
+WEB-1392,2025-10-21,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!71
+WEB-1392,2025-10-21,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!72
+WEB-1393,2025-10-22,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!73
+WEB-1394,2025-10-23,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!75
+WEB-1394,2025-10-23,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!76
+WEB-1394,2025-10-23,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!74
+WEB-1395,2025-10-25,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!79
+WEB-1395,2025-10-25,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!78
+WEB-1395,2025-10-25,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!77
+WEB-1396,2025-10-27,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!80
+WEB-1397,2025-10-28,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!81
+WEB-1398,2025-10-29,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!82
+WEB-1398,2025-10-29,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!84
+WEB-1398,2025-10-29,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!83
+WEB-1399,2025-10-29,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!85
+WEB-1399,2025-10-29,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!86
+WEB-1400,2025-10-30,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!87
+WEB-1400,2025-10-30,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!88
+WEB-1401,2025-10-30,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!89
+WEB-1401,2025-10-30,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!90
+WEB-1402,2025-10-30,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!92
+WEB-1402,2025-10-30,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!91
+WEB-1402,2025-10-30,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!93
+WEB-1403,2025-10-31,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!94
+MKT-20251101,2025-11-01,Farmers' market,Apple Juice 750ml,11,3.2,35.2,,,,Oct-Dec 2025!99
+MKT-20251101,2025-11-01,Farmers' market,Damson Jam 340g,18,4.5,81.0,,,,Oct-Dec 2025!100
+MKT-20251101,2025-11-01,Farmers' market,Dry Cider 500ml,12,3.6,43.2,,,,Oct-Dec 2025!96
+MKT-20251101,2025-11-01,Farmers' market,Gift Box (3 bottles),15,14.0,210.0,,,,Oct-Dec 2025!102
+MKT-20251101,2025-11-01,Farmers' market,Hedgerow Chutney 300g,15,4.2,63.0,,,,Oct-Dec 2025!101
+MKT-20251101,2025-11-01,Farmers' market,Medium Cider 500ml,18,3.8,68.4,,,,Oct-Dec 2025!97
+MKT-20251101,2025-11-01,Farmers' market,Perry 500ml,5,4.2,21.0,,,,Oct-Dec 2025!98
+WEB-1404,2025-11-01,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!103
+WEB-1405,2025-11-01,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!106
+WEB-1405,2025-11-01,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!104
+WEB-1405,2025-11-01,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!105
+WEB-1406,2025-11-01,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!108
+WEB-1406,2025-11-01,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!107
+WEB-1407,2025-11-01,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!109
+WEB-1407,2025-11-01,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!110
+WEB-1408,2025-11-02,Online shop,Medium Cider 500ml,1,3.8,3.8,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!111
+WEB-1409,2025-11-02,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!113
+WEB-1409,2025-11-02,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!114
+WEB-1409,2025-11-02,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!112
+WEB-1410,2025-11-03,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!115
+WEB-1411,2025-11-03,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!116
+WEB-1411,2025-11-03,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!117
+WEB-1411,2025-11-03,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!118
+WEB-1412,2025-11-03,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!120
+WEB-1412,2025-11-03,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!119
+WEB-1413,2025-11-03,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!123
+WEB-1413,2025-11-03,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!122
+WEB-1413,2025-11-03,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!121
+WEB-1414,2025-11-04,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!124
+WEB-1415,2025-11-04,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!125
+WEB-1415,2025-11-04,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!126
+WEB-1415,2025-11-04,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!127
+WEB-1416,2025-11-04,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!129
+WEB-1416,2025-11-04,Online shop,Perry 500ml,3,4.2,12.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!128
+WEB-1417,2025-11-05,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!130
+WEB-1418,2025-11-05,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!132
+WEB-1418,2025-11-05,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!131
+WEB-1418,2025-11-05,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!133
+WEB-1419,2025-11-05,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!134
+WEB-1419,2025-11-05,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!135
+WEB-1419,2025-11-05,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!136
+WEB-1420,2025-11-05,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!137
+WEB-1421,2025-11-05,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!139
+WEB-1421,2025-11-05,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!138
+WEB-1421,2025-11-05,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!140
+WEB-1422,2025-11-06,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!141
+WEB-1423,2025-11-06,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!143
+WEB-1423,2025-11-06,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!142
+WEB-1424,2025-11-07,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!145
+WEB-1424,2025-11-07,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!146
+WEB-1424,2025-11-07,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!144
+WEB-1425,2025-11-07,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!149
+WEB-1425,2025-11-07,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!147
+WEB-1425,2025-11-07,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!148
+WEB-1426,2025-11-07,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!150
+WEB-1426,2025-11-07,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!151
+WEB-1427,2025-11-07,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!153
+WEB-1427,2025-11-07,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!152
+WEB-1427,2025-11-07,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!154
+WEB-1428,2025-11-08,Online shop,Apple Juice 750ml,1,3.2,3.2,,,Typed total was £32.00; qty × price = £3.20. Used qty × price.,Oct-Dec 2025!156
+WEB-1428,2025-11-08,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!155
+WEB-1429,2025-11-08,Online shop,Apple Juice 750ml,2,3.2,6.4,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!157
+WEB-1429,2025-11-08,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!159
+WEB-1429,2025-11-08,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!158
+WEB-1430,2025-11-08,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!160
+WEB-1430,2025-11-08,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!161
+WEB-1430,2025-11-08,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!162
+WEB-1431,2025-11-08,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!163
+WEB-1432,2025-11-09,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!165
+WEB-1432,2025-11-09,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!164
+WEB-1433,2025-11-09,Online shop,Dry Cider 500ml,1,3.6,3.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!166
+WEB-1433,2025-11-09,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!167
+WEB-1434,2025-11-09,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!169
+WEB-1434,2025-11-09,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!168
+WEB-1435,2025-11-09,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!170
+WEB-1435,2025-11-09,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!171
+WEB-1435,2025-11-09,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!172
+WEB-1436,2025-11-09,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!175
+WEB-1436,2025-11-09,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!174
+WEB-1436,2025-11-09,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!173
+WEB-1437,2025-11-09,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!177
+WEB-1437,2025-11-09,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!176
+WEB-1437,2025-11-09,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!178
+WEB-1438,2025-11-10,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!180
+WEB-1438,2025-11-10,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!181
+WEB-1438,2025-11-10,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!179
+WEB-1439,2025-11-10,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!182
+WS-1111-3,2025-11-11,Wholesale,Apple Juice 750ml,24,2.24,53.76,Malvern Larder (example),,,Oct-Dec 2025!184
+WS-1111-3,2025-11-11,Wholesale,Dry Cider 500ml,24,2.52,60.48,Malvern Larder (example),,,Oct-Dec 2025!183
+WS-1111-3,2025-11-11,Wholesale,Gift Box (3 bottles),12,9.8,117.6,Malvern Larder (example),,,Oct-Dec 2025!185
+WEB-1440,2025-11-12,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!186
+WEB-1441,2025-11-12,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!187
+WEB-1441,2025-11-12,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!188
+WEB-1442,2025-11-12,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!189
+WEB-1443,2025-11-13,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!190
+WEB-1444,2025-11-13,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!193
+WEB-1444,2025-11-13,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!191
+WEB-1444,2025-11-13,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!192
+WEB-1432,2025-11-14,Online shop,Apple Juice 750ml,-1,3.2,-3.2,,refund - damaged in post,,Oct-Dec 2025!194
+WEB-1445,2025-11-14,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!195
+WEB-1446,2025-11-14,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!196
+WEB-1447,2025-11-14,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!197
+MKT-20251115,2025-11-15,Farmers' market,Apple Juice 750ml,11,3.2,35.2,,,Typed total was £352.00; qty × price = £35.20. Used qty × price.,Oct-Dec 2025!201
+MKT-20251115,2025-11-15,Farmers' market,Damson Jam 340g,13,4.5,58.5,,,,Oct-Dec 2025!202
+MKT-20251115,2025-11-15,Farmers' market,Dry Cider 500ml,10,3.6,36.0,,,,Oct-Dec 2025!198
+MKT-20251115,2025-11-15,Farmers' market,Gift Box (3 bottles),9,14.0,126.0,,,,Oct-Dec 2025!204
+MKT-20251115,2025-11-15,Farmers' market,Hedgerow Chutney 300g,10,4.2,42.0,,,,Oct-Dec 2025!203
+MKT-20251115,2025-11-15,Farmers' market,Medium Cider 500ml,12,3.8,45.6,,,,Oct-Dec 2025!199
+MKT-20251115,2025-11-15,Farmers' market,Perry 500ml,12,4.2,50.4,,,,Oct-Dec 2025!200
+WEB-1448,2025-11-16,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!205
+WEB-1448,2025-11-16,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!206
+WEB-1449,2025-11-16,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!207
+WEB-1449,2025-11-16,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!209
+WEB-1449,2025-11-16,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!208
+WEB-1450,2025-11-16,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!211
+WEB-1450,2025-11-16,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!210
+WEB-1451,2025-11-17,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!213
+WEB-1451,2025-11-17,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!212
+WEB-1452,2025-11-17,Online shop,Damson Jam 340g,2,4.5,9.0,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!216
+WEB-1452,2025-11-17,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!214
+WEB-1452,2025-11-17,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!215
+WEB-1453,2025-11-18,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!218
+WEB-1454,2025-11-18,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!220
+WEB-1454,2025-11-18,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!219
+WEB-1454,2025-11-18,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!221
+WEB-1455,2025-11-18,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!225
+WEB-1455,2025-11-18,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!222
+WEB-1455,2025-11-18,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!223
+WEB-1456,2025-11-18,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!226
+WEB-1457,2025-11-18,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!227
+WS-1118-3,2025-11-18,Wholesale,Apple Juice 750ml,12,2.24,26.88,Malvern Larder (example),,,Oct-Dec 2025!229
+WS-1118-3,2025-11-18,Wholesale,Gift Box (3 bottles),24,9.8,235.2,Malvern Larder (example),,,Oct-Dec 2025!230
+WS-1118-3,2025-11-18,Wholesale,Medium Cider 500ml,18,2.66,47.88,Malvern Larder (example),,,Oct-Dec 2025!228
+WS-1118-5,2025-11-18,Wholesale,Apple Juice 750ml,24,2.24,53.76,Kington Village Shop (example),,,Oct-Dec 2025!234
+WS-1118-5,2025-11-18,Wholesale,Gift Box (3 bottles),18,9.8,176.4,Kington Village Shop (example),,,Oct-Dec 2025!231
+WS-1118-5,2025-11-18,Wholesale,Hedgerow Chutney 300g,24,2.94,70.56,Kington Village Shop (example),,,Oct-Dec 2025!233
+WS-1118-5,2025-11-18,Wholesale,Medium Cider 500ml,18,2.66,47.88,Kington Village Shop (example),,,Oct-Dec 2025!232
+WEB-1458,2025-11-19,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!235
+WEB-1459,2025-11-19,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!236
+WEB-1460,2025-11-19,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!239
+WEB-1460,2025-11-19,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,Typed total was £9.40; qty × price = £8.40. Used qty × price.,Oct-Dec 2025!237
+WEB-1460,2025-11-19,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!238
+WEB-1461,2025-11-19,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!240
+WEB-1461,2025-11-19,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!241
+WEB-1462,2025-11-19,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!244
+WEB-1462,2025-11-19,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,Typed total was £84.00; qty × price = £8.40. Used qty × price.,Oct-Dec 2025!242
+WEB-1462,2025-11-19,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!243
+WEB-1463,2025-11-20,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!247
+WEB-1463,2025-11-20,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!245
+WEB-1463,2025-11-20,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!246
+WEB-1464,2025-11-21,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!249
+WEB-1464,2025-11-21,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!250
+WEB-1464,2025-11-21,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!248
+WEB-1465,2025-11-21,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!251
+WEB-1465,2025-11-21,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!252
+WEB-1466,2025-11-22,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!255
+WEB-1466,2025-11-22,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!253
+WEB-1466,2025-11-22,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!254
+WEB-1467,2025-11-22,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!256
+WEB-1468,2025-11-22,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!258
+WEB-1468,2025-11-22,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!257
+WEB-1469,2025-11-22,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!260
+WEB-1469,2025-11-22,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!261
+WEB-1469,2025-11-22,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!259
+WEB-1470,2025-11-23,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!262
+WEB-1471,2025-11-23,Online shop,Dry Cider 500ml,2,3.6,7.2,,,Typed total was £8.20; qty × price = £7.20. Used qty × price.,Oct-Dec 2025!264
+WEB-1471,2025-11-23,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!263
+WEB-1471,2025-11-23,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!266
+WEB-1472,2025-11-23,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!268
+WEB-1472,2025-11-23,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!267
+WEB-1473,2025-11-23,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!269
+WEB-1474,2025-11-23,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!270
+WEB-1474,2025-11-23,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!271
+WEB-1475,2025-11-25,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!272
+WEB-1475,2025-11-25,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!274
+WEB-1475,2025-11-25,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!273
+WEB-1476,2025-11-25,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!275
+WEB-1477,2025-11-25,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!277
+WEB-1477,2025-11-25,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!276
+WEB-1478,2025-11-25,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!279
+WEB-1478,2025-11-25,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!278
+WEB-1478,2025-11-25,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!280
+WS-1125-1,2025-11-25,Wholesale,Medium Cider 500ml,6,2.66,15.96,Ledbury Deli (example),,,Oct-Dec 2025!282
+WS-1125-1,2025-11-25,Wholesale,Perry 500ml,18,2.94,52.92,Ledbury Deli (example),,,Oct-Dec 2025!281
+WS-1125-3,2025-11-25,Wholesale,Damson Jam 340g,18,3.15,56.7,Malvern Larder (example),,,Oct-Dec 2025!283
+WS-1125-3,2025-11-25,Wholesale,Gift Box (3 bottles),12,9.8,117.6,Malvern Larder (example),,,Oct-Dec 2025!285
+WS-1125-3,2025-11-25,Wholesale,Hedgerow Chutney 300g,24,2.94,70.56,Malvern Larder (example),,,Oct-Dec 2025!286
+WS-1125-3,2025-11-25,Wholesale,Medium Cider 500ml,12,2.66,31.92,Malvern Larder (example),,,Oct-Dec 2025!284
+WEB-1479,2025-11-26,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!287
+WEB-1480,2025-11-27,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!288
+WEB-1480,2025-11-27,Online shop,Perry 500ml,2,4.2,8.4,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!289
+WEB-1481,2025-11-28,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!290
+WEB-1482,2025-11-28,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!291
+WEB-1482,2025-11-28,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!292
+WEB-1483,2025-11-28,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!293
+WEB-1483,2025-11-28,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!294
+MKT-20251129,2025-11-29,Farmers' market,Apple Juice 750ml,11,3.2,35.2,,,,Oct-Dec 2025!298
+MKT-20251129,2025-11-29,Farmers' market,Damson Jam 340g,13,4.5,58.5,,,,Oct-Dec 2025!299
+MKT-20251129,2025-11-29,Farmers' market,Dry Cider 500ml,5,3.6,18.0,,,,Oct-Dec 2025!295
+MKT-20251129,2025-11-29,Farmers' market,Gift Box (3 bottles),18,14.0,252.0,,,,Oct-Dec 2025!301
+MKT-20251129,2025-11-29,Farmers' market,Hedgerow Chutney 300g,10,4.2,42.0,,,,Oct-Dec 2025!300
+MKT-20251129,2025-11-29,Farmers' market,Medium Cider 500ml,12,3.8,45.6,,,,Oct-Dec 2025!296
+MKT-20251129,2025-11-29,Farmers' market,Perry 500ml,14,4.2,58.8,,,Typed total was £59.80; qty × price = £58.80. Used qty × price.,Oct-Dec 2025!297
+WEB-1484,2025-11-29,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!302
+WEB-1477,2025-11-30,Online shop,Gift Box (3 bottles),-1,14.0,-14.0,,refund - damaged in post,,Oct-Dec 2025!303
+WEB-1485,2025-11-30,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!306
+WEB-1485,2025-11-30,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!305
+WEB-1485,2025-11-30,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!304
+WEB-1486,2025-11-30,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!307
+WEB-1486,2025-11-30,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!308
+WEB-1487,2025-11-30,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!309
+WEB-1488,2025-12-02,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!311
+WEB-1488,2025-12-02,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!312
+WEB-1489,2025-12-02,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!315
+WEB-1489,2025-12-02,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!314
+WEB-1489,2025-12-02,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!313
+WEB-1490,2025-12-03,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!318
+WEB-1490,2025-12-03,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!317
+WEB-1490,2025-12-03,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!316
+WEB-1491,2025-12-03,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!319
+WEB-1492,2025-12-04,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!320
+WEB-1493,2025-12-04,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!323
+WEB-1493,2025-12-04,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!322
+WEB-1493,2025-12-04,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!321
+WEB-1494,2025-12-04,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,Typed total was £43.00; qty × price = £42.00. Used qty × price.,Oct-Dec 2025!325
+WEB-1494,2025-12-04,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!324
+WEB-1495,2025-12-04,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!328
+WEB-1495,2025-12-04,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!326
+WEB-1495,2025-12-04,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!327
+WEB-1496,2025-12-04,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!329
+WEB-1497,2025-12-04,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!331
+WEB-1497,2025-12-04,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!330
+WEB-1498,2025-12-05,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!332
+WEB-1498,2025-12-05,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!333
+WEB-1499,2025-12-05,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!335
+WEB-1499,2025-12-05,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!334
+WEB-1499,2025-12-05,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!336
+WEB-1500,2025-12-06,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!339
+WEB-1500,2025-12-06,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!338
+WEB-1500,2025-12-06,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!340
+WEB-1501,2025-12-06,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!343
+WEB-1501,2025-12-06,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!341
+WEB-1501,2025-12-06,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!342
+WEB-1502,2025-12-06,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!344
+WEB-1503,2025-12-06,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!345
+WEB-1504,2025-12-07,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!346
+WEB-1504,2025-12-07,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!348
+WEB-1504,2025-12-07,Online shop,Perry 500ml,3,4.2,12.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!347
+WEB-1505,2025-12-07,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!349
+WEB-1506,2025-12-07,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!350
+WEB-1507,2025-12-07,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!351
+WEB-1508,2025-12-08,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!352
+WEB-1509,2025-12-08,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!353
+WEB-1510,2025-12-08,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!356
+WEB-1510,2025-12-08,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!354
+WEB-1510,2025-12-08,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!355
+WEB-1511,2025-12-08,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!360
+WEB-1511,2025-12-08,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!359
+WEB-1511,2025-12-08,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!357
+WEB-1512,2025-12-09,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!361
+WEB-1512,2025-12-09,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!362
+WEB-1513,2025-12-09,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!363
+WEB-1513,2025-12-09,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!365
+WEB-1513,2025-12-09,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!364
+WEB-1514,2025-12-10,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!367
+WEB-1514,2025-12-10,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!368
+WEB-1515,2025-12-10,Online shop,Medium Cider 500ml,2,3.8,7.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!369
+WEB-1516,2025-12-10,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!371
+WEB-1516,2025-12-10,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!370
+WEB-1516,2025-12-10,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!372
+WEB-1517,2025-12-11,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!373
+WEB-1517,2025-12-11,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!375
+WEB-1517,2025-12-11,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!374
+WEB-1518,2025-12-11,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!376
+WEB-1518,2025-12-11,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!377
+WEB-1519,2025-12-12,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!378
+WEB-1519,2025-12-12,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!379
+WEB-1520,2025-12-12,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!380
+WEB-1521,2025-12-12,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!384
+WEB-1521,2025-12-12,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!381
+WEB-1521,2025-12-12,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!382
+WEB-1522,2025-12-12,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!386
+WEB-1522,2025-12-12,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!385
+WEB-1523,2025-12-12,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!388
+WEB-1523,2025-12-12,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!387
+MKT-20251213,2025-12-13,Farmers' market,Apple Juice 750ml,11,3.2,35.2,,,,Oct-Dec 2025!392
+MKT-20251213,2025-12-13,Farmers' market,Damson Jam 340g,17,4.5,76.5,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!393
+MKT-20251213,2025-12-13,Farmers' market,Dry Cider 500ml,10,3.6,36.0,,,,Oct-Dec 2025!389
+MKT-20251213,2025-12-13,Farmers' market,Gift Box (3 bottles),21,14.0,294.0,,,,Oct-Dec 2025!395
+MKT-20251213,2025-12-13,Farmers' market,Hedgerow Chutney 300g,24,4.2,100.8,,,,Oct-Dec 2025!394
+MKT-20251213,2025-12-13,Farmers' market,Medium Cider 500ml,16,3.8,60.8,,,,Oct-Dec 2025!390
+MKT-20251213,2025-12-13,Farmers' market,Perry 500ml,20,4.2,84.0,,,,Oct-Dec 2025!391
+WEB-1511,2025-12-13,Online shop,Damson Jam 340g,-1,4.5,-4.5,,refund - damaged in post,,Oct-Dec 2025!396
+WEB-1524,2025-12-13,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!397
+WEB-1525,2025-12-13,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!398
+WEB-1526,2025-12-14,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!400
+WEB-1526,2025-12-14,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!399
+WEB-1526,2025-12-14,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!401
+WEB-1527,2025-12-15,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!403
+WEB-1527,2025-12-15,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!402
+WEB-1527,2025-12-15,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!405
+WEB-1528,2025-12-15,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!406
+WEB-1529,2025-12-16,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!407
+WEB-1530,2025-12-16,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!408
+WEB-1531,2025-12-16,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!410
+WEB-1531,2025-12-16,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!411
+WEB-1531,2025-12-16,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!409
+WEB-1532,2025-12-17,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!414
+WEB-1532,2025-12-17,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!413
+WEB-1532,2025-12-17,Online shop,Perry 500ml,2,4.2,8.4,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!412
+WEB-1533,2025-12-17,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!417
+WEB-1533,2025-12-17,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!416
+WEB-1533,2025-12-17,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!415
+WEB-1534,2025-12-17,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!418
+WEB-1534,2025-12-17,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!419
+WEB-1535,2025-12-17,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!422
+WEB-1535,2025-12-17,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!421
+WEB-1535,2025-12-17,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!420
+WEB-1536,2025-12-18,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!424
+WEB-1536,2025-12-18,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!423
+WEB-1537,2025-12-19,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!425
+WEB-1538,2025-12-19,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!428
+WEB-1538,2025-12-19,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!427
+WEB-1539,2025-12-20,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!429
+WEB-1540,2025-12-20,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!430
+WEB-1541,2025-12-20,Online shop,Dry Cider 500ml,1,3.6,3.6,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!431
+WEB-1542,2025-12-20,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!432
+WEB-1542,2025-12-20,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!434
+WEB-1542,2025-12-20,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!433
+WEB-1543,2025-12-21,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!435
+WEB-1544,2025-12-21,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!437
+WEB-1544,2025-12-21,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!436
+WEB-1545,2025-12-21,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!439
+WEB-1545,2025-12-21,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!438
+WEB-1546,2025-12-22,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!441
+WEB-1546,2025-12-22,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!442
+WEB-1546,2025-12-22,Online shop,Perry 500ml,3,4.2,12.6,,,,Oct-Dec 2025!440
+WEB-1547,2025-12-22,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!444
+WEB-1547,2025-12-22,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!443
+WEB-1547,2025-12-22,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!445
+WEB-1548,2025-12-22,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!446
+WEB-1549,2025-12-23,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!448
+WEB-1549,2025-12-23,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!447
+WEB-1550,2025-12-23,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!449
+WEB-1550,2025-12-23,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!451
+WEB-1550,2025-12-23,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!450
+WEB-1551,2025-12-23,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!454
+WEB-1551,2025-12-23,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!453
+WEB-1551,2025-12-23,Online shop,Hedgerow Chutney 300g,3,4.2,12.6,,,,Oct-Dec 2025!452
+WEB-1552,2025-12-23,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!457
+WEB-1552,2025-12-23,Online shop,Dry Cider 500ml,2,3.6,7.2,,,,Oct-Dec 2025!456
+WEB-1552,2025-12-23,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!455
+WEB-1553,2025-12-23,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!458
+WEB-1553,2025-12-23,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!459
+WS-1223-4,2025-12-23,Wholesale,Damson Jam 340g,18,3.15,56.7,Bromyard Stores (example),,,Oct-Dec 2025!461
+WS-1223-4,2025-12-23,Wholesale,Hedgerow Chutney 300g,6,2.94,17.64,Bromyard Stores (example),,,Oct-Dec 2025!460
+WS-1223-4,2025-12-23,Wholesale,Medium Cider 500ml,24,2.66,63.84,Bromyard Stores (example),,,Oct-Dec 2025!462
+WEB-1554,2025-12-24,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!464
+WEB-1554,2025-12-24,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!463
+WEB-1555,2025-12-24,Online shop,Damson Jam 340g,3,4.5,13.5,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!466
+WEB-1555,2025-12-24,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!467
+WEB-1555,2025-12-24,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!465
+WEB-1556,2025-12-24,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!468
+WEB-1556,2025-12-24,Online shop,Medium Cider 500ml,3,3.8,11.4,,,Quantity was blank: worked out from typed total ÷ price. Please confirm.,Oct-Dec 2025!470
+WEB-1556,2025-12-24,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!469
+WEB-1557,2025-12-25,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!473
+WEB-1557,2025-12-25,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!471
+WEB-1558,2025-12-25,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!475
+WEB-1558,2025-12-25,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!474
+WEB-1559,2025-12-25,Online shop,Damson Jam 340g,1,4.5,4.5,,,Typed total was £5.50; qty × price = £4.50. Used qty × price.,Oct-Dec 2025!477
+WEB-1559,2025-12-25,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!476
+WEB-1560,2025-12-26,Online shop,Damson Jam 340g,2,4.5,9.0,,,,Oct-Dec 2025!480
+WEB-1560,2025-12-26,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!478
+WEB-1560,2025-12-26,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!479
+MKT-20251227,2025-12-27,Farmers' market,Apple Juice 750ml,8,3.2,25.6,,,,Oct-Dec 2025!484
+MKT-20251227,2025-12-27,Farmers' market,Damson Jam 340g,15,4.5,67.5,,,,Oct-Dec 2025!485
+MKT-20251227,2025-12-27,Farmers' market,Dry Cider 500ml,13,3.6,46.8,,,,Oct-Dec 2025!481
+MKT-20251227,2025-12-27,Farmers' market,Gift Box (3 bottles),17,14.0,238.0,,,,Oct-Dec 2025!487
+MKT-20251227,2025-12-27,Farmers' market,Hedgerow Chutney 300g,12,4.2,50.4,,,,Oct-Dec 2025!486
+MKT-20251227,2025-12-27,Farmers' market,Medium Cider 500ml,19,3.8,72.2,,,,Oct-Dec 2025!482
+MKT-20251227,2025-12-27,Farmers' market,Perry 500ml,14,4.2,58.8,,,,Oct-Dec 2025!483
+WEB-1561,2025-12-27,Online shop,Apple Juice 750ml,3,3.2,9.6,,,,Oct-Dec 2025!489
+WEB-1561,2025-12-27,Online shop,Gift Box (3 bottles),1,14.0,14.0,,,,Oct-Dec 2025!488
+WEB-1561,2025-12-27,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!490
+WEB-1562,2025-12-28,Online shop,Apple Juice 750ml,2,3.2,6.4,,,,Oct-Dec 2025!492
+WEB-1562,2025-12-28,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!493
+WEB-1562,2025-12-28,Online shop,Perry 500ml,2,4.2,8.4,,,,Oct-Dec 2025!491
+WEB-1563,2025-12-28,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!495
+WEB-1563,2025-12-28,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!494
+WEB-1564,2025-12-28,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!496
+WEB-1564,2025-12-28,Online shop,Damson Jam 340g,1,4.5,4.5,,,,Oct-Dec 2025!497
+WEB-1565,2025-12-28,Online shop,Medium Cider 500ml,1,3.8,3.8,,,,Oct-Dec 2025!498
+WEB-1566,2025-12-28,Online shop,Damson Jam 340g,3,4.5,13.5,,,,Oct-Dec 2025!499
+WEB-1567,2025-12-29,Online shop,Apple Juice 750ml,1,3.2,3.2,,,,Oct-Dec 2025!501
+WEB-1568,2025-12-29,Online shop,Medium Cider 500ml,2,3.8,7.6,,,,Oct-Dec 2025!503
+WEB-1568,2025-12-29,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!502
+WEB-1569,2025-12-30,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!505
+WEB-1569,2025-12-30,Online shop,Perry 500ml,1,4.2,4.2,,,,Oct-Dec 2025!504
+WEB-1570,2025-12-30,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!507
+WEB-1570,2025-12-30,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!506
+WEB-1571,2025-12-31,Online shop,Dry Cider 500ml,3,3.6,10.8,,,,Oct-Dec 2025!509
+WEB-1571,2025-12-31,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!510
+WEB-1571,2025-12-31,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!508
+WEB-1572,2025-12-31,Online shop,Dry Cider 500ml,1,3.6,3.6,,,,Oct-Dec 2025!511
+WEB-1572,2025-12-31,Online shop,Gift Box (3 bottles),3,14.0,42.0,,,,Oct-Dec 2025!513
+WEB-1572,2025-12-31,Online shop,Hedgerow Chutney 300g,1,4.2,4.2,,,,Oct-Dec 2025!512
+WEB-1573,2025-12-31,Online shop,Hedgerow Chutney 300g,2,4.2,8.4,,,,Oct-Dec 2025!515
+WEB-1573,2025-12-31,Online shop,Medium Cider 500ml,3,3.8,11.4,,,,Oct-Dec 2025!514
+WEB-1574,2025-12-31,Online shop,Gift Box (3 bottles),2,14.0,28.0,,,,Oct-Dec 2025!516

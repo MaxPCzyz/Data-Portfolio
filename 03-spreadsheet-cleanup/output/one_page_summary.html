@@ -1,0 +1,46 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Spreadsheet Clean-up Summary</title>
+<style>
+:root { --text:#191919; --text2:#666; --line:#e6e6e6; --accent:#257de0; --panel:#f7f7f7; --warn:#fff2cc; }
+body { font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--text); background:#fff; max-width:900px;
+       margin:0 auto; padding:20px 16px; font-size:13px; line-height:1.4; }
+h1 { font-size:1.4rem; margin:0 0 2px; } h2 { font-size:1rem; margin:14px 0 6px; } .sub { color:var(--text2); margin:0 0 10px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; }
+.tile { background:var(--panel); border-radius:6px; padding:8px 10px; } .tv { font-size:1.25rem; font-weight:600; } .tl { color:var(--text2); font-size:.8rem; }
+.wrap { overflow-x:auto; } table { border-collapse:collapse; width:100%; font-size:11px; }
+td,th { border:1px solid var(--line); padding:2px 5px; text-align:left; } .before td,.before th,.after td,.after th { white-space:nowrap; }
+.before th { background:var(--warn); } .after th { background:#dbe9fa; } 
+.tag { color:var(--text2); font-size:9px; } .two { display:grid; grid-template-columns:3fr 2fr; gap:14px; } .two > div { min-width:0; }
+@media (max-width:640px) { .two { grid-template-columns:1fr; } }
+.foot { color:var(--text2); font-size:.75rem; margin-top:10px; }
+</style></head><body>
+<h1>From messy sales log to a spreadsheet you can trust</h1>
+<p class="sub">Pear Tree Lane Cider &amp; Preserves (a fictional small producer) · sales log for 2025</p>
+<div class="grid">
+<div class="tile"><div class="tl">Clean order lines</div><div class="tv">1,546</div><div class="tl">from 1,620 rows over 4 tabs</div></div>
+<div class="tile"><div class="tl">2025 sales</div><div class="tv">£27,780.26</div><div class="tl">checked to the penny</div></div>
+<div class="tile"><div class="tl">Busiest month</div><div class="tv">November</div><div class="tl">Nov + Dec = 29% of the year</div></div>
+<div class="tile"><div class="tl">Rows for the owner to confirm</div><div class="tv">89</div><div class="tl">highlighted, not guessed</div></div>
+</div>
+
+<h2>Before: the July–September tab as it was</h2>
+<div class="wrap"><table class="before"><tr><th>Order no.</th><th>Date</th><th>Product</th><th>Channel</th><th>Price</th><th>Qty Sold</th><th>Line Total</th><th>Customer</th></tr><tr><td>WEB-1239</td><td>01-07-25</td><td>dry cider 500 ml</td><td>Online&nbsp;Shop&nbsp;</td><td>3.6</td><td>2</td><td>7.2</td><td></td></tr><tr><td>web-1239</td><td>01-07-25</td><td>Perry 500ml</td><td>Online&nbsp;Shop&nbsp;</td><td>4.2</td><td>3</td><td>12.6</td><td></td></tr><tr><td>WS-0701-3</td><td>01-07-25</td><td>apple juice</td><td>Trade account</td><td>2.24&nbsp;</td><td>12</td><td>26.88</td><td>&nbsp;&nbsp;Malvern&nbsp;Larder&nbsp;(example)</td></tr><tr><td>WS-0701-3</td><td>1 Jul 2025</td><td>dry cider 500 ml</td><td>Trade account</td><td>£2.52 ea</td><td>24</td><td>60.48</td><td>Malvern Larder (example)</td></tr><tr><td>ws-0701-3</td><td>01-07-25</td><td>MEDIUM CIDER 500 ML</td><td>WHOLESALE</td><td>2.66</td><td>6</td><td>15.96</td><td>&nbsp;&nbsp;Malvern&nbsp;Larder&nbsp;(example)</td></tr><tr><td>WS-0701-3</td><td>1 Jul 2025</td><td>Hedgerow Chutney 300g</td><td>Wholesale</td><td>£2.94</td><td>12</td><td>35.28</td><td>Malvern Larder (example)</td></tr><tr><td>WEB-1240</td><td>2 Jul 2025</td><td>Giftbox x3</td><td>Online&nbsp;Shop&nbsp;</td><td>£14.00 ea</td><td>1</td><td>14</td><td></td></tr><tr><td>WEB-1240</td><td>02-07-25</td><td>PERRY 500ML</td><td>web</td><td>£4.20</td><td>1</td><td>4.2</td><td>&nbsp;&nbsp;</td></tr></table></div>
+<h2>After: the same orders in the clean Orders table</h2>
+<div class="wrap"><table class="after"><tr><th>Order ID</th><th>Date</th><th>Channel</th><th>Product</th><th>Qty</th><th>Price</th><th>Line total</th></tr><tr><td>WEB-1239</td><td>01/07/2025</td><td>Online shop</td><td>Dry Cider 500ml</td><td>2</td><td>£3.60</td><td>£7.20</td></tr><tr><td>WEB-1239</td><td>01/07/2025</td><td>Online shop</td><td>Perry 500ml</td><td>3</td><td>£4.20</td><td>£12.60</td></tr><tr><td>WS-0701-3</td><td>01/07/2025</td><td>Wholesale</td><td>Apple Juice 750ml</td><td>12</td><td>£2.24</td><td>£26.88</td></tr><tr><td>WS-0701-3</td><td>01/07/2025</td><td>Wholesale</td><td>Dry Cider 500ml</td><td>24</td><td>£2.52</td><td>£60.48</td></tr><tr><td>WS-0701-3</td><td>01/07/2025</td><td>Wholesale</td><td>Hedgerow Chutney 300g</td><td>12</td><td>£2.94</td><td>£35.28</td></tr><tr><td>WS-0701-3</td><td>01/07/2025</td><td>Wholesale</td><td>Medium Cider 500ml</td><td>6</td><td>£2.66</td><td>£15.96</td></tr><tr><td>WEB-1240</td><td>02/07/2025</td><td>Online shop</td><td>Gift Box (3 bottles)</td><td>1</td><td>£14.00</td><td>£14.00</td></tr><tr><td>WEB-1240</td><td>02/07/2025</td><td>Online shop</td><td>Perry 500ml</td><td>1</td><td>£4.20</td><td>£4.20</td></tr></table></div>
+
+<div class="two"><div>
+<h2>What was wrong</h2>
+<table><tr><td>Empty rows</td><td>12</td></tr><tr><td>Monthly subtotal rows typed in among the orders</td><td>12</td></tr><tr><td>Title rows above the headings, and 4 tabs with different column orders/names (&#x27;Qty Sold&#x27; vs &#x27;Quantity&#x27;, &#x27;Order no.&#x27; vs &#x27;Order&#x27;, an extra Notes column)</td><td>4</td></tr><tr><td>Dates typed as text in 4 different formats (03/04/2025, 5 Jul 2025, 05-07-25, 05.11.25)</td><td>940</td></tr><tr><td>Order numbers in lower case</td><td>105</td></tr><tr><td>Sales channel spelt 15 different ways</td><td>1,272</td></tr><tr><td>Product names spelt 29 different ways (case, sizes, typos like &#x27;Cidre&#x27;)</td><td>1,199</td></tr><tr><td>Prices stored as text (&#x27;£3.80&#x27;, &#x27;£3.80 ea&#x27;, &#x27;3.8 &#x27;)</td><td>685</td></tr><tr><td>Quantities stored as text (&#x27;2&#x27;, &#x27;3 btl&#x27;, &#x27;12 units&#x27;)</td><td>292</td></tr><tr><td>Blank quantities</td><td>52</td></tr><tr><td>Typed line totals that don&#x27;t equal quantity × price (typing slips)</td><td>41</td></tr><tr><td>Rows pasted in twice (identical order, date, product, quantity and price)</td><td>38</td></tr></table></div>
+<div>
+<h2>What the owner gets</h2>
+<ul>
+<li><b>One Orders table</b> instead of four differently laid-out tabs. Line totals are a formula, so typing slips can't creep back in.</li>
+<li><b>A Summary sheet</b>: monthly sales by channel and sales by product, all built from formulas that update when new orders are added.</li>
+<li><b>A Checks sheet</b> that shows OK when everything adds up.</li>
+<li><b>A Cleaning log</b> listing every change, and a <b>Check</b> column marking the 89 rows that need a human eye.</li>
+</ul>
+<h2>Sales by channel</h2>
+<table><tr><td>Online shop</td><td>£10,952.50</td><td>39%</td></tr><tr><td>Farmers&#x27; market</td><td>£8,756.20</td><td>32%</td></tr><tr><td>Wholesale</td><td>£8,071.56</td><td>29%</td></tr></table>
+</div></div>
+<p class="foot">Data simulated with a fixed seed; no real customers. Checks: all 1,546 cleaned rows match a hidden answer key exactly; the owner's 12 old monthly subtotals reconcile with the clean data; every formula was recalculated independently and matched. By Max Czyz · <a href="mailto:maxpczyz@gmail.com">maxpczyz@gmail.com</a> · <a href="https://www.linkedin.com/in/max-czyz-232076217">LinkedIn</a>.</p>
+</body></html>

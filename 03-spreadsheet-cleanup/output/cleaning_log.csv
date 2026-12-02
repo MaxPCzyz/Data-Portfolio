@@ -1,0 +1,14 @@
+Issue,Rows affected,What I did
+Empty rows,12,Removed
+Monthly subtotal rows typed in among the orders,12,Removed from the data; monthly totals are now calculated by formula on the Summary sheet
+"Title rows above the headings, and 4 tabs with different column orders/names ('Qty Sold' vs 'Quantity', 'Order no.' vs 'Order', an extra Notes column)",4,Combined all tabs into one Orders table with one set of headings
+"Dates typed as text in 4 different formats (03/04/2025, 5 Jul 2025, 05-07-25, 05.11.25)",940,Converted to real dates (UK day/month order)
+Order numbers in lower case,105,Converted to upper case
+Sales channel spelt 15 different ways,1272,"Standardised to 3 channels: Online shop, Farmers' market, Wholesale"
+"Product names spelt 29 different ways (case, sizes, typos like 'Cidre')",1199,Matched to the 7 products on the Products sheet
+"Prices stored as text ('£3.80', '£3.80 ea', '3.8 ')",685,Converted to numbers
+"Quantities stored as text ('2', '3 btl', '12 units')",292,Converted to numbers
+Blank quantities,52,Worked out from the typed total ÷ price and flagged for the owner to confirm
+Typed line totals that don't equal quantity × price (typing slips),41,Line totals are now a formula (qty × price); the old typed figure is kept in the flag note
+"Rows pasted in twice (identical order, date, product, quantity and price)",38,Removed the second copy
+Rows that still couldn't be understood,0,"None, so nothing was guessed or dropped silently"
