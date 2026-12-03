@@ -276,7 +276,7 @@ def main():
               "## Key figures", ""]
     for k, v in facts.items():
         lines.append(f"- {k}: {v:,.4f}" if isinstance(v, float) else f"- {k}: {v}")
-    (OUT / "checks.md").write_text("\n".join(lines) + "\n")
+    (OUT / "checks.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     # --- HTML report ---
     def tile(label, value, sub):
@@ -356,8 +356,8 @@ I removed everything that isn't a product sale, including orders that were enter
 <p class="foot">Data: Chen, D. (2012). <i>Online Retail II</i>. UCI Machine Learning Repository, doi:10.24432/C5CG6D, licensed CC BY 4.0.
 This is a real anonymised retailer's data from 2009–2011, used here as a portfolio example. Analysis and report by Max Czyz · <a href="mailto:maxpczyz@gmail.com">maxpczyz@gmail.com</a> · <a href="https://www.linkedin.com/in/max-czyz-232076217">LinkedIn</a>.</p>
 </body></html>"""
-    (OUT / "sales_report.html").write_text(report)
-    print((OUT / "checks.md").read_text())
+    (OUT / "sales_report.html").write_text(report, encoding="utf-8")
+    print((OUT / "checks.md").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":
