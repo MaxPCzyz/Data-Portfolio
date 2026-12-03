@@ -31,7 +31,7 @@ def main():
     monthly["value"] = monthly["value"].astype(float)
     OUT.parent.mkdir(exist_ok=True)
     monthly[["month", "value"]].to_csv(OUT, index=False)
-    (OUT.parent / "j598_downloaded_on.txt").write_text(date.today().isoformat() + "\n")
+    (OUT.parent / "j598_downloaded_on.txt").write_text(date.today().isoformat() + "\n", encoding="utf-8")
     print(f"Saved {len(monthly)} months ({monthly['month'].iat[0]} to {monthly['month'].iat[-1]}) to {OUT}")
 
 
