@@ -61,13 +61,13 @@ def simulate(rng):
             for prod in pick_products(rng, m, k=rng.integers(1, 4)):
                 rows.append(line(f"WEB-{web_no}", day, "Online shop", prod, rng.integers(1, 4), PRODUCTS[prod][0]))
         # Farmers' market every other Saturday
-        if day.dayofweek == 5 and (day.isocalendar().week % 2 == 0):
+        if day.day_of_week == 5 and (day.isocalendar().week % 2 == 0):
             for i, prod in enumerate(PRODUCTS):
                 q = max(0, int(rng.poisson(PRODUCTS[prod][1][m - 1] * 1.6)))
                 if q:
                     rows.append(line(f"MKT-{day:%Y%m%d}", day, "Farmers' market", prod, q, PRODUCTS[prod][0]))
         # Wholesale: each shop orders roughly monthly, on a weekday
-        if day.dayofweek == 1:
+        if day.day_of_week == 1:
             for shop in WHOLESALERS:
                 if rng.random() < 0.23:
                     oid = f"WS-{day:%m%d}-{WHOLESALERS.index(shop) + 1}"
@@ -102,7 +102,7 @@ def messy_date(rng, d, quarter):
     if quarter == 2:
         return d.strftime("%d/%m/%Y")  # text, UK order
     if quarter == 3:
-        return d.strftime("%-d %b %Y") if rng.random() < 0.5 else d.strftime("%d-%m-%y")
+        return f"{d.day} {d:%b %Y}" if rng.random() < 0.5 else d.strftime("%d-%m-%y")
     return d.to_pydatetime() if rng.random() < 0.6 else d.strftime("%d.%m.%y")
 
 
