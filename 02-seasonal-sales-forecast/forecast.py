@@ -201,7 +201,7 @@ def main():
         f"- Worked example (Nov, scaled so last Nov = £10,000): central £{ex['mid']:,.0f}, 80% range £{ex['lo80']:,.0f}-£{ex['hi80']:,.0f}",
         "- Range ordering check (low95 <= low80 <= forecast <= high80 <= high95): passed",
     ]
-    (OUT / "checks.md").write_text("\n".join(checks) + "\n")
+    (OUT / "checks.md").write_text("\n".join(checks) + "\n", encoding="utf-8")
 
     # 6. HTML report
     rows = "".join(
@@ -261,10 +261,10 @@ I compared the model with two rules of thumb an owner might use: "same as the sa
 <p><b>Why the forecast is so upbeat:</b> 2026 has been strong, with sales up on 2025 in every month so far. The model assumes that momentum mostly continues. In {n_below80} of the 12 months, last year's figure is below the 80% range, and in {n_below95} it's below even the 95% range. So the forecast leans heavily on growth continuing. If you think 2026 was a one-off, plan with the "same month last year" column instead, and treat the forecast as the upside.</p>
 <p><b>Limits:</b> the forecast assumes next year behaves broadly like recent years. It can't foresee shocks such as a pandemic, a big change in postage costs or a new competitor. The ONS revises recent months, so later downloads can differ slightly.</p>
 
-<p class="foot">Data: Office for National Statistics, Retail Sales Index series J598 (value, not seasonally adjusted, non-store retailing, small businesses), downloaded {(HERE / 'data' / 'j598_downloaded_on.txt').read_text().strip()}. Contains public sector information licensed under the Open Government Licence v3.0. Analysis by Max Czyz · <a href="mailto:maxpczyz@gmail.com">maxpczyz@gmail.com</a> · <a href="https://www.linkedin.com/in/max-czyz-232076217">LinkedIn</a>.</p>
+<p class="foot">Data: Office for National Statistics, Retail Sales Index series J598 (value, not seasonally adjusted, non-store retailing, small businesses), downloaded {(HERE / 'data' / 'j598_downloaded_on.txt').read_text(encoding="utf-8").strip()}. Contains public sector information licensed under the Open Government Licence v3.0. Analysis by Max Czyz · <a href="mailto:maxpczyz@gmail.com">maxpczyz@gmail.com</a> · <a href="https://www.linkedin.com/in/max-czyz-232076217">LinkedIn</a>.</p>
 </body></html>"""
-    (OUT / "forecast_report.html").write_text(html)
-    print((OUT / "checks.md").read_text())
+    (OUT / "forecast_report.html").write_text(html, encoding="utf-8")
+    print((OUT / "checks.md").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":
