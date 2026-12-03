@@ -89,7 +89,7 @@ td,th {{ border:1px solid var(--line); padding:2px 5px; text-align:left; }} .bef
 </div></div>
 <p class="foot">Data simulated with a fixed seed; no real customers. Checks: all {len(clean):,} cleaned rows match a hidden answer key exactly; the owner's 12 old monthly subtotals reconcile with the clean data; every formula was recalculated independently and matched. By Max Czyz · <a href="mailto:maxpczyz@gmail.com">maxpczyz@gmail.com</a> · <a href="https://www.linkedin.com/in/max-czyz-232076217">LinkedIn</a>.</p>
 </body></html>"""
-    (OUT / "one_page_summary.html").write_text(page)
+    (OUT / "one_page_summary.html").write_text(page, encoding="utf-8")
     print("Saved", OUT / "one_page_summary.html", "| peak", peak, "| Nov+Dec share", round(nd, 3), "| raw rows", raw_rows)
 
 
